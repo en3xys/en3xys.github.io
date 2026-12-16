@@ -4,27 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VocaPuzzle | Enes Çetin</title>
-    <meta name="description" content="VocaPuzzle - İngilizce kelime ezberleten, CEFR seviyeli ve çok oyunculu interaktif mobil kelime oyunu.">
+    <meta name="description" content="VocaPuzzle - CEFR seviyeli, harf çarkı ve çapraz bulmaca mekanikli İngilizce kelime oyunu.">
     <meta name="author" content="Enes Çetin">
     <meta name="google-site-verification" content="TQxXKDguKToObDTY3gqACdXx5j2RQaTUSalGz2P1AHY">
     <link rel="canonical" href="https://enescetin.net/projects/vocapuzzle.html">
 
-    <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://enescetin.net/projects/vocapuzzle.html">
     <meta property="og:title" content="VocaPuzzle | Enes Çetin">
-    <meta property="og:description" content="VocaPuzzle - İngilizce kelime ezberleten, CEFR seviyeli ve çok oyunculu interaktif mobil kelime oyunu.">
+    <meta property="og:description" content="CEFR seviyeli, harf çarkı ve çapraz bulmaca mekanikli İngilizce kelime oyunu.">
     <meta property="og:image" content="https://enescetin.net/projects/vocapuzzle/logo.jpg">
     <meta property="og:locale" content="tr_TR">
 
-    <!-- Twitter -->
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:url" content="https://enescetin.net/projects/vocapuzzle.html">
     <meta name="twitter:title" content="VocaPuzzle | Enes Çetin">
-    <meta name="twitter:description" content="VocaPuzzle - İngilizce kelime ezberleten, CEFR seviyeli ve çok oyunculu interaktif mobil kelime oyunu.">
+    <meta name="twitter:description" content="CEFR seviyeli, harf çarkı ve çapraz bulmaca mekanikli İngilizce kelime oyunu.">
     <meta name="twitter:image" content="https://enescetin.net/projects/vocapuzzle/logo.jpg">
 
-    <!-- Schema.org Structured Data (JSON-LD) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -32,16 +28,8 @@
       "name": "VocaPuzzle",
       "operatingSystem": "Android",
       "applicationCategory": "GameApplication",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Enes Çetin",
-        "url": "https://enescetin.net"
-      },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "author": { "@type": "Person", "name": "Enes Çetin", "url": "https://enescetin.net" },
       "image": "https://enescetin.net/projects/vocapuzzle/logo.jpg",
       "downloadUrl": "https://play.google.com/store/apps/details?id=net.enescetin.vocapuzzle"
     }
@@ -50,149 +38,117 @@
     <link rel="icon" type="image/png" href="../img/logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="../css/site.css">
-    <link rel="stylesheet" href="../css/theme.css">
-    <script src="../js/theme.js"></script>
-    <style>
-        main {
-            max-width: 920px;
-            margin: 40px auto 60px auto;
-            padding: 0 20px;
-        }
-    </style>
+    <link rel="stylesheet" href="../css/cinematic.css">
 </head>
 <body>
-
     <a class="skip-link" href="#main">İçeriğe geç</a>
-    <header class="site-header">
+
+    <header class="site-header" id="siteHeader">
         <div class="wrap topbar">
             <a class="wordmark" href="../index.html" aria-label="Enes Çetin, ana sayfa">
                 <svg class="wordmark-mark" viewBox="92 89 328 328" aria-hidden="true">
                     <defs>
-                        <filter id="wordmark-ink">
-                            <feFlood />
-                            <feComposite in2="SourceAlpha" operator="in" />
-                        </filter>
+                        <filter id="wordmark-ink"><feFlood /><feComposite in2="SourceAlpha" operator="in" /></filter>
                     </defs>
                     <image href="../img/logo.png" width="512" height="512" filter="url(#wordmark-ink)" />
                 </svg>
                 Enes Çetin
             </a>
             <nav class="site-nav" aria-label="Ana menü">
-                <a href="../index.html#projects">Projeler</a>
+                <a href="../index.html#games">Oyunlar</a>
                 <a href="../blog/index.html">Blog</a>
                 <a href="../about.html">Hakkımda</a>
                 <a href="../contact.html">İletişim</a>
             </nav>
-            <button class="theme-switch" id="themeToggle" type="button" aria-label="Temayı değiştir"></button>
         </div>
     </header>
 
-    <main id="main" tabindex="-1">
-        <a href="../index.html" class="back-link"><i class="fas fa-arrow-left"></i> Ana Sayfaya Dön</a>
-
-        <div class="project-header">
-            <div class="project-header-left">
-                <img src="vocapuzzle/logo.jpg" alt="VocaPuzzle Logo" class="project-logo">
-                <div class="project-title">
-                    <h1>VocaPuzzle</h1>
-                    <div class="tech-stack">
-                        <span class="tech-badge">React Native</span>
-                        <span class="tech-badge">TypeScript</span>
-                        <span class="tech-badge">Expo</span>
-                        <span class="tech-badge">Zustand</span>
+    <section class="page-hero compact" aria-labelledby="app-title">
+        <img src="vocapuzzle/1.png" alt="" class="page-hero-bg" style="filter: blur(16px) brightness(0.42); transform: scale(1.1);" aria-hidden="true">
+        <div class="page-hero-scrim" aria-hidden="true"></div>
+        <div class="wrap-article">
+            <a href="../index.html#mobile" class="back-link"><i class="fas fa-arrow-left"></i> Mobil Projelere Dön</a>
+            <div class="app-hero-row">
+                <div class="app-hero-left">
+                    <img src="vocapuzzle/logo.jpg" alt="VocaPuzzle Logo" class="app-hero-logo" width="80" height="80">
+                    <div>
+                        <div class="post-tags" style="margin-bottom: 0.5rem;">
+                            <span class="tag-pill">React Native</span>
+                            <span class="tag-pill">TypeScript</span>
+                            <span class="tag-pill">Android</span>
+                        </div>
+                        <h1 id="app-title" style="margin-bottom: 0.35rem;">VocaPuzzle</h1>
+                        <p class="page-hero-lead">Harf çarkı ve çapraz bulmacayla CEFR A1–C1 İngilizce kelime oyunu.</p>
                     </div>
                 </div>
-            </div>
-            <a href="https://play.google.com/store/apps/details?id=net.enescetin.vocapuzzle" target="_blank" rel="noopener noreferrer" class="play-store-btn">
-                <i class="fab fa-google-play"></i> Play Store'da Gör
-            </a>
-        </div>
-
-        <!-- Project Specs Bar -->
-        <div class="specs-bar">
-            <div class="spec-item"><i class="fas fa-mobile-alt"></i> Platform: <strong>Android</strong></div>
-            <div class="spec-item"><i class="fas fa-tags"></i> Kategori: <strong>Kelime & Bulmaca</strong></div>
-            <div class="spec-item"><i class="fas fa-code-branch"></i> Mimari: <strong>React Native (Expo)</strong></div>
-            <div class="spec-item"><i class="fas fa-check-circle"></i> Durum: <strong>Google Play'de Canlı</strong></div>
-        </div>
-
-        <div class="gallery-container">
-            <img src="vocapuzzle/1.png" alt="Screenshot 1" class="gallery-item">
-            <img src="vocapuzzle/2.png" alt="Screenshot 2" class="gallery-item">
-            <img src="vocapuzzle/3.png" alt="Screenshot 3" class="gallery-item">
-            <img src="vocapuzzle/4.png" alt="Screenshot 4" class="gallery-item">
-            <img src="vocapuzzle/5.png" alt="Screenshot 5" class="gallery-item">
-            <img src="vocapuzzle/6.png" alt="Screenshot 6" class="gallery-item">
-            <img src="vocapuzzle/7.png" alt="Screenshot 7" class="gallery-item">
-        </div>
-
-        <div class="content-section">
-            <h2>Proje Hakkında</h2>
-            <p>VocaPuzzle, Avrupa Dil Standartları (CEFR A1-C1) çerçevesine uygun olarak geliştirilmiş, mobil cihazlar için tasarlanmış aşamalı bir İngilizce kelime geliştirme uygulamasıdır. Klasik ve sıkıcı kelime kartı ezberleme yöntemlerinin yerine, dairesel harf çarkı üzerinden anagram sözcükler türetme ve bu sözcükleri dinamik çapraz bulmaca matrislerine yerleştirme mekanizmasına dayanır.</p>
-            <p>Uygulama; 3.775 adedi aşkın kelimeden oluşan zengin veri havuzu, 1:1 Türkçe tanımları, detaylı anlam açıklamaları ve örnek cümle yapısıyla oyuncuların hem görsel hem de işitsel hafızasını destekler.</p>
-        </div>
-
-        <div class="content-section">
-            <h2>Öne Çıkan Özellikler</h2>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-layer-group"></i></div>
-                    <h4>CEFR Seviye Havuzu</h4>
-                    <p>A1'den C1'e kadar sınıflandırılmış, 1:1 Türkçe karşılıkları ve örnek cümleleriyle 3.775+ kelimelik zengin veri seti.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-map-marked-alt"></i></div>
-                    <h4>10 Tematik Diyar</h4>
-                    <p>Kutsal Kütüphane'den Zaman Tapınağı'na uzanan 10 farklı atmosferik tema ve 60 aşamalı zorluk seviyesi.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-volume-up"></i></div>
-                    <h4>Sesli Telaffuz (TTS)</h4>
-                    <p>İngilizce ve Türkçe kelimelerin doğal telaffuzlarını 3 farklı hız ayarında (0.75x, 1.0x, 1.25x) dinleme desteği.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-book-bookmark"></i></div>
-                    <h4>Vocabulary Vault</h4>
-                    <p>Çözülen veya tekrar edilmek istenen kelimelerin kaydedilmesini ve aranabilmesini sağlayan kişisel kelime defteri.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-random"></i></div>
-                    <h4>Harf Çarkı Karıştırma</h4>
-                    <p>Fisher-Yates algoritmasıyla harf çarkının dinamik ve akıcı olarak yeniden dizilmesini sağlayan karıştırma sistemi.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-lightbulb"></i></div>
-                    <h4>Akıllı İpucu Sistemi</h4>
-                    <p>Türkçe anlam açıklaması sunan ipuçları ve bulmaca üzerinde doğrudan harf açan dinamik destek butonları.</p>
+                <div class="project-hero-actions" style="margin-top: 0;">
+                    <a href="https://play.google.com/store/apps/details?id=net.enescetin.vocapuzzle" target="_blank" rel="noopener noreferrer" class="btn-pill-light">
+                        <i class="fab fa-google-play"></i> Google Play ↗
+                    </a>
+                    <a href="../vocapuzzle-privacy-policy.html" class="btn-pill-ghost">Gizlilik</a>
                 </div>
             </div>
         </div>
+    </section>
 
-        <div class="content-section">
-            <h2>Geliştirme & Teknik Mimari</h2>
-            <ul>
-                <li><strong>Pedagojik Veri Mimarisi:</strong> İngilizce ve Türkçe kelime listeleri standartlaştırılmış JSON yapısında birleştirilmiş, telifsiz özgün tanımlar hazırlanmıştır.</li>
-                <li><strong>Dinamik Seviye Üreticisi (LevelGenerator):</strong> Backtracking algoritması ile matris üzerindeki çakışma ve boşluk kurallarına göre bulmacalar dinamik üretilir.</li>
-                <li><strong>Durum Yönetimi:</strong> Zustand ve AsyncStorage ile yüksek performanslı, minimalist state yönetimi ve veri kalıcılığı.</li>
-                <li><strong>Platform:</strong> Android 15 (Target SDK 35, Compile SDK 35), Expo SDK 51 ve TypeScript ile tip güvenliği.</li>
-            </ul>
-        </div>
+    <main id="main" tabindex="-1" class="wrap-article">
+        <section class="page-section no-border">
+            <div class="section-kicker">Ekran Görüntüleri</div>
+            <div class="phone-gallery">
+                <div class="phone-shot" data-caption="VocaPuzzle — Ekran 1"><img src="vocapuzzle/1.png" alt="VocaPuzzle 1" loading="lazy"></div>
+                <div class="phone-shot" data-caption="VocaPuzzle — Ekran 2"><img src="vocapuzzle/2.png" alt="VocaPuzzle 2" loading="lazy"></div>
+                <div class="phone-shot" data-caption="VocaPuzzle — Ekran 3"><img src="vocapuzzle/3.png" alt="VocaPuzzle 3" loading="lazy"></div>
+                <div class="phone-shot" data-caption="VocaPuzzle — Ekran 4"><img src="vocapuzzle/4.png" alt="VocaPuzzle 4" loading="lazy"></div>
+                <div class="phone-shot" data-caption="VocaPuzzle — Ekran 5"><img src="vocapuzzle/5.png" alt="VocaPuzzle 5" loading="lazy"></div>
+                <div class="phone-shot" data-caption="VocaPuzzle — Ekran 6"><img src="vocapuzzle/6.png" alt="VocaPuzzle 6" loading="lazy"></div>
+                <div class="phone-shot" data-caption="VocaPuzzle — Ekran 7"><img src="vocapuzzle/7.png" alt="VocaPuzzle 7" loading="lazy"></div>
+            </div>
+        </section>
 
-        <!-- Next/Prev Navigation Bar -->
-        <div class="project-nav-bar">
-            <a href="fishingstoresim.html" class="nav-proj-btn"><i class="fas fa-arrow-left"></i> Önceki: Fishing Store Simulator</a>
-            <a href="vocabuilder.html" class="nav-proj-btn">Sonraki: VocaBuilder 3000 <i class="fas fa-arrow-right"></i></a>
-        </div>
+        <section class="page-section">
+            <div class="section-kicker">Özet</div>
+            <h2 class="section-h2">Neler Var?</h2>
+            <p class="section-lead">Klasik kelime kartı ezberlemek yerine harf çarkından kelimeler türetip çapraz bulmaca çözerek İngilizce kelime pratiği yapabileceğin bir uygulama.</p>
 
+            <div class="app-highlights">
+                <div class="highlight-item">
+                    <h3>3.775+ Kelime (A1–C1)</h3>
+                    <p>CEFR seviyelerine ayrılmış, Türkçe anlamları ve örnek cümleleriyle geniş havuz.</p>
+                </div>
+                <div class="highlight-item">
+                    <h3>10 Tema &amp; 60 Seviye</h3>
+                    <p>Aşamalı zorluk artışı ve dinamik bulmaca matrisi üretimi.</p>
+                </div>
+                <div class="highlight-item">
+                    <h3>Sesli Telaffuz (TTS)</h3>
+                    <p>3 farklı hız ayarında (0.75x, 1.0x, 1.25x) dinleme desteği.</p>
+                </div>
+                <div class="highlight-item">
+                    <h3>Kişisel Kelime Defteri</h3>
+                    <p>Çözülen ve tekrar edilmek istenen kelimeleri çevrimdışı kaydetme.</p>
+                </div>
+            </div>
+
+            <div class="post-nav-container">
+                <a href="fishingstoresim.html" class="post-nav-card">
+                    <span class="post-nav-label"><i class="fas fa-arrow-left"></i> Önceki Proje</span>
+                    <span class="post-nav-title">Fishing Store Simulator</span>
+                </a>
+                <a href="vocabuilder.html" class="post-nav-card">
+                    <span class="post-nav-label">Sonraki Proje <i class="fas fa-arrow-right"></i></span>
+                    <span class="post-nav-title">VocaBuilder 3000</span>
+                </a>
+            </div>
+        </section>
     </main>
 
     <footer class="site-footer">
-        <div class="wrap footer-content">
-            <p class="meta">© 2026 Enes Çetin</p>
+        <div class="wrap footer-inner">
+            <p class="footer-copy">© 2026 Enes Çetin</p>
             <div class="footer-links">
+                <a href="https://vexengames.com" target="_blank" rel="noopener noreferrer">Vexen Games</a>
                 <a href="https://github.com/en3xys" target="_blank" rel="noopener noreferrer">GitHub</a>
                 <a href="https://www.linkedin.com/in/enes-%C3%A7etin-363b74324/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                 <a href="https://play.google.com/store/apps/dev?id=6855907188560115347" target="_blank" rel="noopener noreferrer">Google Play</a>
@@ -202,103 +158,12 @@
         </div>
     </footer>
 
-    <!-- Lightbox Modal -->
-    <div id="lightbox" class="lightbox" aria-hidden="true">
-        <span class="lightbox-close" aria-label="Kapat">&times;</span>
-        <button class="lightbox-btn lightbox-prev" aria-label="Önceki">&#10094;</button>
-        <button class="lightbox-btn lightbox-next" aria-label="Sonraki">&#10095;</button>
-        <div class="lightbox-img-wrapper">
-            <img id="lightbox-img" src="" alt="Büyütülmüş Ekran Görüntüsü">
-            <div id="lightbox-counter" class="lightbox-counter"></div>
-        </div>
+    <div id="lightboxModal" class="lightbox-modal">
+        <span class="lightbox-close" title="Kapat">&times;</span>
+        <img class="lightbox-img" id="lightboxImg" alt="Büyütülmüş Ekran Görüntüsü">
+        <div id="lightboxCaption" class="lightbox-caption"></div>
     </div>
 
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const galleryItems = document.querySelectorAll('.gallery-item');
-            const lightbox = document.getElementById('lightbox');
-            const lightboxImg = document.getElementById('lightbox-img');
-            const lightboxCounter = document.getElementById('lightbox-counter');
-            const closeBtn = document.querySelector('.lightbox-close');
-            const prevBtn = document.querySelector('.lightbox-prev');
-            const nextBtn = document.querySelector('.lightbox-next');
-
-            let currentIndex = 0;
-            const images = Array.from(galleryItems).map(item => item.src);
-
-            if (images.length === 0) return;
-
-            function updateLightbox(index) {
-                currentIndex = (index + images.length) % images.length;
-                lightboxImg.src = images[currentIndex];
-                lightboxCounter.textContent = `${currentIndex + 1} / ${images.length}`;
-            }
-
-            function openLightbox(index) {
-                updateLightbox(index);
-                lightbox.classList.add('active');
-                lightbox.setAttribute('aria-hidden', 'false');
-                document.body.style.overflow = 'hidden';
-            }
-
-            function closeLightbox() {
-                lightbox.classList.remove('active');
-                lightbox.setAttribute('aria-hidden', 'true');
-                document.body.style.overflow = '';
-            }
-
-            galleryItems.forEach((item, index) => {
-                item.addEventListener('click', () => openLightbox(index));
-            });
-
-            closeBtn.addEventListener('click', closeLightbox);
-            prevBtn.addEventListener('click', (e) => { e.stopPropagation(); updateLightbox(currentIndex - 1); });
-            nextBtn.addEventListener('click', (e) => { e.stopPropagation(); updateLightbox(currentIndex + 1); });
-
-            lightbox.addEventListener('click', (e) => {
-                if (e.target === lightbox || e.target.classList.contains('lightbox-img-wrapper')) {
-                    closeLightbox();
-                }
-            });
-
-            document.addEventListener('keydown', (e) => {
-                if (!lightbox.classList.contains('active')) return;
-                if (e.key === 'Escape') closeLightbox();
-                if (e.key === 'ArrowLeft') updateLightbox(currentIndex - 1);
-                if (e.key === 'ArrowRight') updateLightbox(currentIndex + 1);
-            });
-
-            let touchStartX = 0;
-            let touchEndX = 0;
-            let touchStartY = 0;
-            let touchEndY = 0;
-
-            lightbox.addEventListener('touchstart', (e) => {
-                touchStartX = e.changedTouches[0].screenX;
-                touchStartY = e.changedTouches[0].screenY;
-            }, { passive: true });
-
-            lightbox.addEventListener('touchend', (e) => {
-                touchEndX = e.changedTouches[0].screenX;
-                touchEndY = e.changedTouches[0].screenY;
-                handleSwipe();
-            }, { passive: true });
-
-            function handleSwipe() {
-                const diffX = touchEndX - touchStartX;
-                const diffY = touchEndY - touchStartY;
-                if (Math.abs(diffX) > Math.abs(diffY) && Math.abs(diffX) > 40) {
-                    if (diffX < 0) {
-                        updateLightbox(currentIndex + 1);
-                    } else {
-                        updateLightbox(currentIndex - 1);
-                    }
-                } else if (diffY > 80 && Math.abs(diffX) < 50) {
-                    closeLightbox();
-                }
-            }
-        });
-    </script>
-
+    <script src="../js/cinematic.js"></script>
 </body>
 </html>

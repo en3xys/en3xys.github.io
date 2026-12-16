@@ -4,27 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VocaBuilder 3000 | Enes Çetin</title>
-    <meta name="description" content="VocaBuilder 3000 - Oxford 3000 kelime havuzunu boşluk doldurma ve yapay zeka ile öğreten mobil eğitim uygulaması.">
+    <meta name="description" content="VocaBuilder 3000 - Oxford 3000 kelime havuzuyla İngilizce sınavlara hazırlık ve kelime tekrar uygulaması.">
     <meta name="author" content="Enes Çetin">
     <meta name="google-site-verification" content="TQxXKDguKToObDTY3gqACdXx5j2RQaTUSalGz2P1AHY">
     <link rel="canonical" href="https://enescetin.net/projects/vocabuilder.html">
 
-    <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://enescetin.net/projects/vocabuilder.html">
     <meta property="og:title" content="VocaBuilder 3000 | Enes Çetin">
-    <meta property="og:description" content="Oxford 3000 kelimeleri ile İngilizce sınavlarına hazırlık mobil uygulaması.">
+    <meta property="og:description" content="Oxford 3000 kelimeleriyle İngilizce kelime öğrenme ve tekrar uygulaması.">
     <meta property="og:image" content="https://enescetin.net/projects/vocabuilder/logo.jpg">
     <meta property="og:locale" content="tr_TR">
 
-    <!-- Twitter -->
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:url" content="https://enescetin.net/projects/vocabuilder.html">
     <meta name="twitter:title" content="VocaBuilder 3000 | Enes Çetin">
-    <meta name="twitter:description" content="Oxford 3000 kelimeleri ile İngilizce sınavlarına hazırlık mobil uygulaması.">
+    <meta name="twitter:description" content="Oxford 3000 kelimeleriyle İngilizce kelime öğrenme ve tekrar uygulaması.">
     <meta name="twitter:image" content="https://enescetin.net/projects/vocabuilder/logo.jpg">
 
-    <!-- Schema.org Structured Data (JSON-LD) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -32,16 +28,8 @@
       "name": "VocaBuilder 3000",
       "operatingSystem": "Android",
       "applicationCategory": "EducationalApplication",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Enes Çetin",
-        "url": "https://enescetin.net"
-      },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "author": { "@type": "Person", "name": "Enes Çetin", "url": "https://enescetin.net" },
       "image": "https://enescetin.net/projects/vocabuilder/logo.jpg",
       "downloadUrl": "https://play.google.com/store/apps/details?id=com.blifly.vocabuilder3000"
     }
@@ -50,146 +38,115 @@
     <link rel="icon" type="image/png" href="../img/logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="../css/site.css">
-    <link rel="stylesheet" href="../css/theme.css">
-    <script src="../js/theme.js"></script>
-    <style>
-        main {
-            max-width: 920px;
-            margin: 40px auto 60px auto;
-            padding: 0 20px;
-        }
-    </style>
+    <link rel="stylesheet" href="../css/cinematic.css">
 </head>
 <body>
-
     <a class="skip-link" href="#main">İçeriğe geç</a>
-    <header class="site-header">
+
+    <header class="site-header" id="siteHeader">
         <div class="wrap topbar">
             <a class="wordmark" href="../index.html" aria-label="Enes Çetin, ana sayfa">
                 <svg class="wordmark-mark" viewBox="92 89 328 328" aria-hidden="true">
                     <defs>
-                        <filter id="wordmark-ink">
-                            <feFlood />
-                            <feComposite in2="SourceAlpha" operator="in" />
-                        </filter>
+                        <filter id="wordmark-ink"><feFlood /><feComposite in2="SourceAlpha" operator="in" /></filter>
                     </defs>
                     <image href="../img/logo.png" width="512" height="512" filter="url(#wordmark-ink)" />
                 </svg>
                 Enes Çetin
             </a>
             <nav class="site-nav" aria-label="Ana menü">
-                <a href="../index.html#projects">Projeler</a>
+                <a href="../index.html#games">Oyunlar</a>
                 <a href="../blog/index.html">Blog</a>
                 <a href="../about.html">Hakkımda</a>
                 <a href="../contact.html">İletişim</a>
             </nav>
-            <button class="theme-switch" id="themeToggle" type="button" aria-label="Temayı değiştir"></button>
         </div>
     </header>
 
-    <main id="main" tabindex="-1">
-        <a href="../index.html" class="back-link"><i class="fas fa-arrow-left"></i> Ana Sayfaya Dön</a>
-
-        <div class="project-header">
-            <div class="project-header-left">
-                <img src="vocabuilder/logo.jpg" alt="VocaBuilder Logo" class="project-logo">
-                <div class="project-title">
-                    <h1>VocaBuilder 3000</h1>
-                    <div class="tech-stack">
-                        <span class="tech-badge">React Native</span>
-                        <span class="tech-badge">Python</span>
-                        <span class="tech-badge">Gemini API</span>
-                        <span class="tech-badge">AsyncStorage</span>
+    <section class="page-hero compact" aria-labelledby="app-title">
+        <img src="vocabuilder/1.png" alt="" class="page-hero-bg" style="filter: blur(16px) brightness(0.42); transform: scale(1.1);" aria-hidden="true">
+        <div class="page-hero-scrim" aria-hidden="true"></div>
+        <div class="wrap-article">
+            <a href="../index.html#mobile" class="back-link"><i class="fas fa-arrow-left"></i> Mobil Projelere Dön</a>
+            <div class="app-hero-row">
+                <div class="app-hero-left">
+                    <img src="vocabuilder/logo.jpg" alt="VocaBuilder Logo" class="app-hero-logo" width="80" height="80">
+                    <div>
+                        <div class="post-tags" style="margin-bottom: 0.5rem;">
+                            <span class="tag-pill">React Native</span>
+                            <span class="tag-pill">Python</span>
+                            <span class="tag-pill">Android</span>
+                        </div>
+                        <h1 id="app-title" style="margin-bottom: 0.35rem;">VocaBuilder 3000</h1>
+                        <p class="page-hero-lead">Oxford 3000 kelime havuzuyla hızlı pratik ve sınav hazırlık uygulaması.</p>
                     </div>
                 </div>
-            </div>
-            <a href="https://play.google.com/store/apps/details?id=com.blifly.vocabuilder3000" target="_blank" rel="noopener noreferrer" class="play-store-btn">
-                <i class="fab fa-google-play"></i> Play Store'da Gör
-            </a>
-        </div>
-
-        <!-- Project Specs Bar -->
-        <div class="specs-bar">
-            <div class="spec-item"><i class="fas fa-mobile-alt"></i> Platform: <strong>Android</strong></div>
-            <div class="spec-item"><i class="fas fa-tags"></i> Kategori: <strong>Eğitim & Sınav Hazırlık</strong></div>
-            <div class="spec-item"><i class="fas fa-code-branch"></i> Mimari: <strong>React Native & Python</strong></div>
-            <div class="spec-item"><i class="fas fa-check-circle"></i> Durum: <strong>Google Play'de Canlı</strong></div>
-        </div>
-
-        <div class="gallery-container">
-            <img src="vocabuilder/1.png" alt="Screenshot 1" class="gallery-item">
-            <img src="vocabuilder/2.png" alt="Screenshot 2" class="gallery-item">
-            <img src="vocabuilder/3.png" alt="Screenshot 3" class="gallery-item">
-            <img src="vocabuilder/4.png" alt="Screenshot 4" class="gallery-item">
-            <img src="vocabuilder/5.png" alt="Screenshot 5" class="gallery-item">
-        </div>
-
-        <div class="content-section">
-            <h2>Proje Hakkında</h2>
-            <p>VocaBuilder 3000, Oxford'un belirlediği en sık kullanılan 3000 İngilizce kelimenin hızlı bir şekilde pratik yapılabilmesi ve kalıcı olarak öğrenilmesi amacıyla geliştirilmiş bir mobil uygulamadır. YDS, YÖKDİL, YKS-DİL ve TOEFL sınavlarına hazırlanan kullanıcıların kelime dağarcığını güçlendirmeyi hedefler.</p>
-        </div>
-
-        <div class="content-section">
-            <h2>Öne Çıkan Özellikler</h2>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-database"></i></div>
-                    <h4>Oxford 3000 Veri Seti</h4>
-                    <p>En kritik 3000 kelimenin seviyelerine göre filtrelendiği kapsamlı akademik sözlük altyapısı.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-pen-fancy"></i></div>
-                    <h4>Boşluk Doldurma & Test</h4>
-                    <p>Bağlamsal öğrenmeyi hızlandıran boşluk tamamlama ve çoktan seçmeli dinamik test modülleri.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-quote-left"></i></div>
-                    <h4>Örnek Cümleler & Anlamlar</h4>
-                    <p>Her kelime için özel hazırlanmış net tanımlar ve günlük/akademik kullanım örnekleri.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-star"></i></div>
-                    <h4>Favoriler Havuzu</h4>
-                    <p>Kullanıcının zorlandığı veya özel olarak tekrar etmek istediği kelimeleri tek tıkla kaydetme imkanı.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-rotate-left"></i></div>
-                    <h4>Hata & Yanlış Analizi</h4>
-                    <p>Yanlış bilinen sözcükleri hafızaya alıp sonradan pratik yapmaya olanak tanıyan "Hatalarım" alanı.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-robot"></i></div>
-                    <h4>Yapay Zeka Destekli Pipeline</h4>
-                    <p>Python ve Gemini API ile regex tabanlı veri temizleme, ID eşleme ve otomatik veri üretimi.</p>
+                <div class="project-hero-actions" style="margin-top: 0;">
+                    <a href="https://play.google.com/store/apps/details?id=com.blifly.vocabuilder3000" target="_blank" rel="noopener noreferrer" class="btn-pill-light">
+                        <i class="fab fa-google-play"></i> Google Play ↗
+                    </a>
+                    <a href="../vocabuilder-privacy-policy.html" class="btn-pill-ghost">Gizlilik</a>
                 </div>
             </div>
         </div>
+    </section>
 
-        <div class="content-section">
-            <h2>Geliştirme Süreci ve Teknik Detaylar</h2>
-            <ul>
-                <li><strong>Veri Pipeline & AI:</strong> Python ve Gemini API promptları ile Oxford 3000 verisi Regex ile temizlenmiş, foreign key mantığıyla çok dilli JSON veritabanı inşa edilmiştir.</li>
-                <li><strong>Performans Optimizasyonu:</strong> 3000 kelimelik geniş veri setinin sıfır gecikmeyle akması için React Native <code>FlatList</code> render optimizasyonu uygulanmıştır.</li>
-                <li><strong>Çevrimdışı Kalıcılık:</strong> "Favoriler" ve "Hatalarım" gibi kullanıcı verilerinin tamamen offline çalışabilmesi amacıyla AsyncStorage entegrasyonu sağlanmıştır.</li>
-                <li><strong>Navigasyon & UX:</strong> React Navigation ile ekranlar arası yumuşak geçişler ve React Hooks ile anlık doğru/yanlış durum geri bildirimleri.</li>
-            </ul>
-        </div>
+    <main id="main" tabindex="-1" class="wrap-article">
+        <section class="page-section no-border">
+            <div class="section-kicker">Ekran Görüntüleri</div>
+            <div class="phone-gallery">
+                <div class="phone-shot" data-caption="VocaBuilder — Ekran 1"><img src="vocabuilder/1.png" alt="VocaBuilder 1" loading="lazy"></div>
+                <div class="phone-shot" data-caption="VocaBuilder — Ekran 2"><img src="vocabuilder/2.png" alt="VocaBuilder 2" loading="lazy"></div>
+                <div class="phone-shot" data-caption="VocaBuilder — Ekran 3"><img src="vocabuilder/3.png" alt="VocaBuilder 3" loading="lazy"></div>
+                <div class="phone-shot" data-caption="VocaBuilder — Ekran 4"><img src="vocabuilder/4.png" alt="VocaBuilder 4" loading="lazy"></div>
+                <div class="phone-shot" data-caption="VocaBuilder — Ekran 5"><img src="vocabuilder/5.png" alt="VocaBuilder 5" loading="lazy"></div>
+            </div>
+        </section>
 
-        <!-- Next/Prev Navigation Bar -->
-        <div class="project-nav-bar">
-            <a href="vocapuzzle.html" class="nav-proj-btn"><i class="fas fa-arrow-left"></i> Önceki: VocaPuzzle</a>
-            <a href="tabuu.html" class="nav-proj-btn">Sonraki: Tabuu <i class="fas fa-arrow-right"></i></a>
-        </div>
+        <section class="page-section">
+            <div class="section-kicker">Özet</div>
+            <h2 class="section-h2">Neler Var?</h2>
+            <p class="section-lead">YDS, YÖKDİL, YKS-DİL ve TOEFL gibi sınavlara hazırlanırken en sık kullanılan 3000 İngilizce kelimeyi pratik yapmak için sade bir araç.</p>
 
+            <div class="app-highlights">
+                <div class="highlight-item">
+                    <h3>Oxford 3000 Havuzu</h3>
+                    <p>Seviyelere göre filtrelenmiş 3000 kelime, net tanımlar ve örnek cümleler.</p>
+                </div>
+                <div class="highlight-item">
+                    <h3>Boşluk Doldurma &amp; Test</h3>
+                    <p>Bağlam içinde kelime tamamlama ve çoktan seçmeli pratik modları.</p>
+                </div>
+                <div class="highlight-item">
+                    <h3>Favoriler &amp; Hatalarım</h3>
+                    <p>Yanlış yapılan veya zorlanılan kelimeleri ayrı listede tekrar edebilme.</p>
+                </div>
+                <div class="highlight-item">
+                    <h3>Tamamen Çevrimdışı</h3>
+                    <p>AsyncStorage ile tüm ilerleme cihazda saklanır, internet gerektirmez.</p>
+                </div>
+            </div>
+
+            <div class="post-nav-container">
+                <a href="vocapuzzle.html" class="post-nav-card">
+                    <span class="post-nav-label"><i class="fas fa-arrow-left"></i> Önceki Proje</span>
+                    <span class="post-nav-title">VocaPuzzle</span>
+                </a>
+                <a href="tabuu.html" class="post-nav-card">
+                    <span class="post-nav-label">Sonraki Proje <i class="fas fa-arrow-right"></i></span>
+                    <span class="post-nav-title">Tabuu</span>
+                </a>
+            </div>
+        </section>
     </main>
 
     <footer class="site-footer">
-        <div class="wrap footer-content">
-            <p class="meta">© 2026 Enes Çetin</p>
+        <div class="wrap footer-inner">
+            <p class="footer-copy">© 2026 Enes Çetin</p>
             <div class="footer-links">
+                <a href="https://vexengames.com" target="_blank" rel="noopener noreferrer">Vexen Games</a>
                 <a href="https://github.com/en3xys" target="_blank" rel="noopener noreferrer">GitHub</a>
                 <a href="https://www.linkedin.com/in/enes-%C3%A7etin-363b74324/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                 <a href="https://play.google.com/store/apps/dev?id=6855907188560115347" target="_blank" rel="noopener noreferrer">Google Play</a>
@@ -199,103 +156,12 @@
         </div>
     </footer>
 
-    <!-- Lightbox Modal -->
-    <div id="lightbox" class="lightbox" aria-hidden="true">
-        <span class="lightbox-close" aria-label="Kapat">&times;</span>
-        <button class="lightbox-btn lightbox-prev" aria-label="Önceki">&#10094;</button>
-        <button class="lightbox-btn lightbox-next" aria-label="Sonraki">&#10095;</button>
-        <div class="lightbox-img-wrapper">
-            <img id="lightbox-img" src="" alt="Büyütülmüş Ekran Görüntüsü">
-            <div id="lightbox-counter" class="lightbox-counter"></div>
-        </div>
+    <div id="lightboxModal" class="lightbox-modal">
+        <span class="lightbox-close" title="Kapat">&times;</span>
+        <img class="lightbox-img" id="lightboxImg" alt="Büyütülmüş Ekran Görüntüsü">
+        <div id="lightboxCaption" class="lightbox-caption"></div>
     </div>
 
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const galleryItems = document.querySelectorAll('.gallery-item');
-            const lightbox = document.getElementById('lightbox');
-            const lightboxImg = document.getElementById('lightbox-img');
-            const lightboxCounter = document.getElementById('lightbox-counter');
-            const closeBtn = document.querySelector('.lightbox-close');
-            const prevBtn = document.querySelector('.lightbox-prev');
-            const nextBtn = document.querySelector('.lightbox-next');
-
-            let currentIndex = 0;
-            const images = Array.from(galleryItems).map(item => item.src);
-
-            if (images.length === 0) return;
-
-            function updateLightbox(index) {
-                currentIndex = (index + images.length) % images.length;
-                lightboxImg.src = images[currentIndex];
-                lightboxCounter.textContent = `${currentIndex + 1} / ${images.length}`;
-            }
-
-            function openLightbox(index) {
-                updateLightbox(index);
-                lightbox.classList.add('active');
-                lightbox.setAttribute('aria-hidden', 'false');
-                document.body.style.overflow = 'hidden';
-            }
-
-            function closeLightbox() {
-                lightbox.classList.remove('active');
-                lightbox.setAttribute('aria-hidden', 'true');
-                document.body.style.overflow = '';
-            }
-
-            galleryItems.forEach((item, index) => {
-                item.addEventListener('click', () => openLightbox(index));
-            });
-
-            closeBtn.addEventListener('click', closeLightbox);
-            prevBtn.addEventListener('click', (e) => { e.stopPropagation(); updateLightbox(currentIndex - 1); });
-            nextBtn.addEventListener('click', (e) => { e.stopPropagation(); updateLightbox(currentIndex + 1); });
-
-            lightbox.addEventListener('click', (e) => {
-                if (e.target === lightbox || e.target.classList.contains('lightbox-img-wrapper')) {
-                    closeLightbox();
-                }
-            });
-
-            document.addEventListener('keydown', (e) => {
-                if (!lightbox.classList.contains('active')) return;
-                if (e.key === 'Escape') closeLightbox();
-                if (e.key === 'ArrowLeft') updateLightbox(currentIndex - 1);
-                if (e.key === 'ArrowRight') updateLightbox(currentIndex + 1);
-            });
-
-            let touchStartX = 0;
-            let touchEndX = 0;
-            let touchStartY = 0;
-            let touchEndY = 0;
-
-            lightbox.addEventListener('touchstart', (e) => {
-                touchStartX = e.changedTouches[0].screenX;
-                touchStartY = e.changedTouches[0].screenY;
-            }, { passive: true });
-
-            lightbox.addEventListener('touchend', (e) => {
-                touchEndX = e.changedTouches[0].screenX;
-                touchEndY = e.changedTouches[0].screenY;
-                handleSwipe();
-            }, { passive: true });
-
-            function handleSwipe() {
-                const diffX = touchEndX - touchStartX;
-                const diffY = touchEndY - touchStartY;
-                if (Math.abs(diffX) > Math.abs(diffY) && Math.abs(diffX) > 40) {
-                    if (diffX < 0) {
-                        updateLightbox(currentIndex + 1);
-                    } else {
-                        updateLightbox(currentIndex - 1);
-                    }
-                } else if (diffY > 80 && Math.abs(diffX) < 50) {
-                    closeLightbox();
-                }
-            }
-        });
-    </script>
-
+    <script src="../js/cinematic.js"></script>
 </body>
 </html>

@@ -50,53 +50,14 @@
     <link rel="icon" type="image/png" href="../img/logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="../css/site.css">
-    <link rel="stylesheet" href="../css/theme.css">
-    <script src="../js/theme.js"></script>
-
-    <style>
-        main {
-            max-width: 860px;
-            margin: 40px auto 70px auto;
-            padding: 0 20px;
-        }
-        .team-grid {
-            display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: 12px;
-            margin: 24px 0 28px 0;
-        }
-        .team-card {
-            background: var(--gray);
-            border: 1px solid var(--border);
-            border-radius: 10px;
-            padding: 16px 14px;
-            text-align: center;
-        }
-        .team-name {
-            font-weight: 700;
-            color: var(--dark);
-            font-size: 0.96rem;
-            margin-bottom: 4px;
-        }
-        .team-role {
-            font-size: 0.78rem;
-            color: var(--text-muted);
-            line-height: 1.4;
-        }
-        @media (max-width: 640px) {
-            .team-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="../css/cinematic.css">
 </head>
 <body>
-
     <a class="skip-link" href="#main">İçeriğe geç</a>
-    <header class="site-header">
+
+    <header class="site-header" id="siteHeader">
         <div class="wrap topbar">
             <a class="wordmark" href="../index.html" aria-label="Enes Çetin, ana sayfa">
                 <svg class="wordmark-mark" viewBox="92 89 328 328" aria-hidden="true">
@@ -111,43 +72,35 @@
                 Enes Çetin
             </a>
             <nav class="site-nav" aria-label="Ana menü">
-                <a href="../index.html#projects">Projeler</a>
-                <a href="../blog/index.html">Blog</a>
+                <a href="../index.html#games">Oyunlar</a>
+                <a href="index.html" aria-current="page">Blog</a>
                 <a href="../about.html">Hakkımda</a>
                 <a href="../contact.html">İletişim</a>
             </nav>
-            <button class="theme-switch" id="themeToggle" type="button" aria-label="Temayı değiştir"></button>
         </div>
     </header>
 
-    <main id="main" tabindex="-1">
-        <a href="index.html" class="back-link">
-            <i class="fas fa-arrow-left"></i> Tüm Blog Yazılarına Dön
-        </a>
-
-        <article class="article-card">
-            <div class="post-header">
-                <div class="post-tags">
-                    <span class="tag-pill"><i class="fas fa-users"></i> Vexen Games</span>
-                    <span class="tag-pill"><i class="fas fa-globe"></i> Stüdyo</span>
-                    <span class="tag-pill"><i class="fas fa-code"></i> Devlog</span>
-                </div>
-
-                <h1 class="post-title">Ekibimiz 3 Kişiye Çıktı ve Vexen Games Yayında!</h1>
-
-                <div class="post-meta">
-                    <span class="meta-item"><i class="fas fa-user-edit"></i> Enes Çetin</span>
-                    <span class="meta-item"><i class="fas fa-calendar-alt"></i> 16 Aralık 2026</span>
-                    <span class="meta-item"><i class="fas fa-clock"></i> 1 dk okuma</span>
-                </div>
+    <section class="page-hero" aria-labelledby="post-title">
+        <img src="images/vexengames/vexen-og.jpg" alt="" class="page-hero-bg" width="1200" height="630" fetchpriority="high" aria-hidden="true">
+        <div class="page-hero-scrim" aria-hidden="true"></div>
+        <div class="wrap-article">
+            <a href="index.html" class="back-link"><i class="fas fa-arrow-left"></i> Tüm Yazılara Dön</a>
+            <div class="post-tags">
+                <span class="tag-pill"><i class="fas fa-users"></i> Vexen Games</span>
+                <span class="tag-pill"><i class="fas fa-globe"></i> Stüdyo</span>
+                <span class="tag-pill"><i class="fas fa-code"></i> Devlog</span>
             </div>
-
-            <!-- Featured Studio Banner -->
-            <div class="featured-image-wrapper img-lightbox-trigger" data-caption="Vexen Games — Bağımsız Oyun Stüdyosu (vexengames.com)">
-                <img src="images/vexengames/vexen-og.jpg" alt="Vexen Games Logosu" class="featured-image" width="1200" height="630" fetchpriority="high">
-                <div class="image-caption"><i class="fas fa-search-plus"></i> Vexen Games kurumsal kimliği ve yeni stüdyo sitemiz (vexengames.com)</div>
+            <h1 id="post-title">Ekibimiz 3 Kişiye Çıktı ve Vexen Games Yayında!</h1>
+            <div class="post-meta">
+                <span class="meta-item"><i class="fas fa-user-edit"></i> Enes Çetin</span>
+                <span class="meta-item"><i class="fas fa-calendar-alt"></i> 16 Aralık 2026</span>
+                <span class="meta-item"><i class="fas fa-clock"></i> 1 dk okuma</span>
             </div>
+        </div>
+    </section>
 
+    <main id="main" tabindex="-1" class="wrap-article article-main">
+        <article>
             <div class="article-content">
                 <p>
                     Yaz tatilinde tek başıma prototipini kurcalamaya başladığım iş bayağı büyüdü. Artık tek başıma değil, <strong>3 kişilik bir ekip</strong> olarak <strong>Vexen Games</strong> çatısı altında devam ediyoruz.
@@ -157,13 +110,12 @@
                     Kod tarafında <strong>Muhammed Maruf Güveli</strong>, 3D sanat ve modelleme tarafında ise <strong>İbrahim Utku Veli</strong> ile birlikte çalışıyoruz. Her şeyi tek başına yetiştirmeye çalışmak yerine görev bölümü yapınca hem epey hızlandık hem de ortaya çıkan işin kalitesi gözle görülür şekilde arttı.
                 </p>
 
-                <!-- Transparent Studio Lockup + 3-Person Team Grid -->
-                <div style="display: flex; justify-content: center; margin: 26px 0 18px 0;">
+                <div class="team-lockup-wrap">
                     <a href="https://vexengames.com" target="_blank" rel="noopener noreferrer" aria-label="Vexen Games">
-                        <img src="images/vexengames/vexen-lockup-dark.webp" alt="Vexen Games" class="logo-on-light" width="1221" height="538" style="height: 46px; width: auto;" loading="lazy">
-                        <img src="images/vexengames/vexen-lockup-light.webp" alt="Vexen Games" class="logo-on-dark" width="1221" height="538" style="height: 46px; width: auto;" loading="lazy">
+                        <img src="images/vexengames/vexen-lockup-light.webp" alt="Vexen Games" width="1221" height="538" loading="lazy">
                     </a>
                 </div>
+
                 <div class="team-grid">
                     <div class="team-card">
                         <div class="team-name">Enes Çetin</div>
@@ -192,19 +144,17 @@
                 </p>
             </div>
 
-            <!-- Blog Post Navigation -->
             <div class="post-nav-container">
                 <a href="ikinci-oyunumuz-the-case-room.html" class="post-nav-card">
-                    <span class="post-nav-label">Sonraki Devlog Yazısı <i class="fas fa-arrow-right"></i></span>
+                    <span class="post-nav-label">Sonraki Devlog <i class="fas fa-arrow-right"></i></span>
                     <span class="post-nav-title">İkinci Oyunumuz Üzerinde Çalışıyoruz: The Case Room</span>
                 </a>
                 <a href="fishing-store-simulator-ultimate-games-anlasmasi.html" class="post-nav-card">
-                    <span class="post-nav-label"><i class="fas fa-arrow-left"></i> Önceki Devlog Yazısı</span>
+                    <span class="post-nav-label"><i class="fas fa-arrow-left"></i> Önceki Devlog</span>
                     <span class="post-nav-title">Fishing Store Simulator İçin Ultimate Games ile Anlaştık!</span>
                 </a>
             </div>
 
-            <!-- Studio Link CTA -->
             <div class="project-link-card">
                 <div class="plc-info">
                     <h4>Vexen Games Stüdyo Sitesi</h4>
@@ -212,20 +162,19 @@
                 </div>
                 <div class="plc-actions">
                     <a href="https://vexengames.com" target="_blank" rel="noopener noreferrer" class="plc-btn">
-                        <i class="fas fa-external-link-alt"></i> vexengames.com
+                        vexengames.com ↗
                     </a>
                     <a href="https://discord.gg/Mweg4MKBbJ" target="_blank" rel="noopener noreferrer" class="plc-btn-steam">
                         <i class="fab fa-discord"></i> Discord
                     </a>
                 </div>
             </div>
-
         </article>
     </main>
 
     <footer class="site-footer">
-        <div class="wrap footer-content">
-            <p class="meta">© 2026 Enes Çetin</p>
+        <div class="wrap footer-inner">
+            <p class="footer-copy">© 2026 Enes Çetin</p>
             <div class="footer-links">
                 <a href="https://vexengames.com" target="_blank" rel="noopener noreferrer">Vexen Games</a>
                 <a href="https://github.com/en3xys" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -237,44 +186,12 @@
         </div>
     </footer>
 
-    <!-- Lightbox Modal -->
     <div id="lightboxModal" class="lightbox-modal">
         <span class="lightbox-close" title="Kapat">&times;</span>
         <img class="lightbox-img" id="lightboxImg" alt="Büyütülmüş Görsel">
         <div id="lightboxCaption" class="lightbox-caption"></div>
     </div>
 
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const modal = document.getElementById('lightboxModal');
-            const modalImg = document.getElementById('lightboxImg');
-            const captionText = document.getElementById('lightboxCaption');
-            const closeBtn = document.querySelector('.lightbox-close');
-
-            function openLightbox(src, caption) {
-                modal.style.display = 'flex';
-                modalImg.src = src;
-                captionText.textContent = caption || '';
-            }
-
-            document.querySelectorAll('.img-lightbox-trigger').forEach(trigger => {
-                trigger.addEventListener('click', () => {
-                    const img = trigger.querySelector('img');
-                    if (img) {
-                        openLightbox(img.src, trigger.getAttribute('data-caption'));
-                    }
-                });
-            });
-
-            closeBtn.addEventListener('click', () => { modal.style.display = 'none'; });
-            modal.addEventListener('click', (e) => {
-                if (e.target === modal) modal.style.display = 'none';
-            });
-            document.addEventListener('keydown', (e) => {
-                if (e.key === 'Escape') modal.style.display = 'none';
-            });
-        });
-    </script>
-
+    <script src="../js/cinematic.js"></script>
 </body>
 </html>

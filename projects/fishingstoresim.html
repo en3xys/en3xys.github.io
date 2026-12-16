@@ -32,7 +32,8 @@
       "name": "Fishing Store Simulator",
       "url": "https://store.steampowered.com/app/3229720/Fishing_Store_Simulator/",
       "sameAs": [
-        "https://store.steampowered.com/app/3229720/Fishing_Store_Simulator/"
+        "https://store.steampowered.com/app/3229720/Fishing_Store_Simulator/",
+        "https://vexengames.com/tr/games/fishing-store-simulator"
       ],
       "genre": ["Simulation", "Co-op", "Management", "Tycoon", "First-Person"],
       "gamePlatform": "PC",
@@ -56,25 +57,14 @@
     <link rel="icon" type="image/png" href="../img/logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="../css/site.css">
-    <link rel="stylesheet" href="../css/theme.css">
-    <script src="../js/theme.js"></script>
-    
-    <style>
-        main {
-            max-width: 1040px;
-            margin: 35px auto 70px auto;
-            padding: 0 20px;
-        }
-    </style>
+    <link rel="stylesheet" href="../css/cinematic.css">
 </head>
 <body>
-
-    <!-- Header Navigation -->
     <a class="skip-link" href="#main">İçeriğe geç</a>
-    <header class="site-header">
+
+    <header class="site-header" id="siteHeader">
         <div class="wrap topbar">
             <a class="wordmark" href="../index.html" aria-label="Enes Çetin, ana sayfa">
                 <svg class="wordmark-mark" viewBox="92 89 328 328" aria-hidden="true">
@@ -89,275 +79,195 @@
                 Enes Çetin
             </a>
             <nav class="site-nav" aria-label="Ana menü">
-                <a href="../index.html#projects">Projeler</a>
+                <a href="../index.html#games" aria-current="page">Oyunlar</a>
                 <a href="../blog/index.html">Blog</a>
                 <a href="../about.html">Hakkımda</a>
                 <a href="../contact.html">İletişim</a>
             </nav>
-            <button class="theme-switch" id="themeToggle" type="button" aria-label="Temayı değiştir"></button>
         </div>
     </header>
 
-    <main id="main" tabindex="-1">
-        <a href="../index.html" class="back-link">
-            <i class="fas fa-arrow-left"></i> Tüm Projelere Dön
-        </a>
-
-        <!-- Hero Showcase Banner -->
-        <section class="game-hero">
-            <div class="hero-layout">
-                <!-- Left: Title, Badges & Actions -->
-                <div class="hero-left">
-                    <div class="hero-badges-row">
-                        <div class="badge-status">
-                            %90 Tamamlandı
-                        </div>
-                        <a href="../blog/fishing-store-simulator-ultimate-games-anlasmasi.html" class="badge-tech"><i class="fas fa-handshake"></i> Yayıncı: Ultimate Games</a>
-                        <a href="https://store.steampowered.com/app/3229720/Fishing_Store_Simulator/" target="_blank" rel="noopener noreferrer" class="badge-tech badge-steam-live"><i class="fab fa-steam"></i> Steam mağazası</a>
-                        <span class="badge-tech"><i class="fas fa-users"></i> 1 - 4 Kişi Co-op</span>
+    <!-- Full-Bleed Sunset Hero -->
+    <section class="page-hero" aria-labelledby="game-title">
+        <img src="../blog/images/ultimategames/fss-bg.webp" alt="" class="page-hero-bg" width="1438" height="810" fetchpriority="high" aria-hidden="true">
+        <div class="page-hero-scrim" aria-hidden="true"></div>
+        <div class="wrap">
+            <a href="../index.html#games" class="back-link"><i class="fas fa-arrow-left"></i> Ana Sayfaya Dön</a>
+            <div class="project-hero-grid">
+                <div>
+                    <div class="post-tags">
+                        <span class="tag-pill"><i class="fas fa-handshake"></i> Yayıncı: Ultimate Games</span>
+                        <span class="tag-pill"><i class="fas fa-users"></i> 1–4 Co-op</span>
+                        <span class="tag-pill"><i class="fab fa-steam"></i> Steam PC</span>
                     </div>
-
-                    <h1 class="game-title">Fishing Store Simulator</h1>
-
-                    <div class="game-slogan">
-                        Kendi balıkçılık malzemeleri mağazanı <span>sıfırdan kur ve işlet!</span>
-                    </div>
-
-                    <p class="game-summary-text">
-                        Küçük bir olta dükkanıyla işe başla, bölgenin en kapsamlı balıkçılık ve avcılık merkezine dönüş. İster tek başına dükkanı çekip çevir, ister arkadaşlarınla takım olup yoğun saatleri birlikte yönet!
+                    <h1 id="game-title">Fishing Store Simulator</h1>
+                    <p class="page-hero-lead">
+                        Küçük bir olta dükkânıyla işe başla, bölgenin en kapsamlı balıkçılık merkezine dönüş. İster tek başına çekip çevir, ister arkadaşlarınla takım ol.
                     </p>
-
-                    <div class="hero-actions">
-                        <a href="https://store.steampowered.com/app/3229720/Fishing_Store_Simulator/" target="_blank" rel="noopener noreferrer" class="steam-store-btn">
-                            <i class="fab fa-steam"></i> Steam'de İstek Listesine Ekle
+                    <div class="project-hero-actions">
+                        <a href="https://store.steampowered.com/app/3229720/Fishing_Store_Simulator/" target="_blank" rel="noopener noreferrer" class="btn-pill-light">
+                            <i class="fab fa-steam"></i> Steam'de İstek Listesine Ekle ↗
                         </a>
-                        <a href="https://vexengames.com/tr/games/fishing-store-simulator" target="_blank" rel="noopener noreferrer" class="devlog-jump-btn">
-                            <i class="fas fa-globe"></i> vexengames.com
-                        </a>
-                        <a href="../blog/fishing-store-simulator-ultimate-games-anlasmasi.html" class="devlog-jump-btn">
-                            <i class="fas fa-pen-nib"></i> Yayıncı Duyurusu
+                        <a href="https://vexengames.com/tr/games/fishing-store-simulator" target="_blank" rel="noopener noreferrer" class="btn-pill-ghost">
+                            vexengames.com ↗
                         </a>
                     </div>
                 </div>
-
-                <!-- Right: Steam Header Artwork Showcase -->
-                <div class="hero-right">
-                    <div class="hero-media-card">
-                        <a href="https://store.steampowered.com/app/3229720/Fishing_Store_Simulator/" target="_blank" rel="noopener noreferrer" title="Steam Mağaza Sayfasında İncele">
-                            <img src="../blog/images/fishingstoresim/NewCapsules/Header%20NotAI.png" alt="Fishing Store Simulator Steam Header" class="hero-header-img" width="920" height="430">
-                        </a>
-                        <div class="hero-media-footer">
-                            <span><i class="fab fa-steam"></i> Steam Mağaza Sayfası</span>
-                            <a href="https://store.steampowered.com/app/3229720/Fishing_Store_Simulator/" target="_blank" rel="noopener noreferrer">Mağazada Gör <i class="fas fa-external-link-alt"></i></a>
-                        </div>
-                    </div>
+                <div class="project-hero-media">
+                    <a href="https://store.steampowered.com/app/3229720/Fishing_Store_Simulator/" target="_blank" rel="noopener noreferrer" aria-label="Steam Mağaza Sayfası">
+                        <img src="../blog/images/fishingstoresim/NewCapsules/Header%20NotAI.png" alt="Fishing Store Simulator Steam Header" width="920" height="430">
+                    </a>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- Developer Story Section -->
-        <section class="story-section">
-            <div class="section-label"><i class="fas fa-lightbulb"></i> Perde Arkası</div>
-            <h2 class="section-title">Bu Oyunu Neden Geliştiriyoruz?</h2>
-            
-            <div class="story-quote-card">
+    <main id="main" tabindex="-1" class="wrap">
+
+        <!-- Developer Story -->
+        <section class="page-section no-border">
+            <div class="section-kicker">Perde Arkası</div>
+            <h2 class="section-h2">Bu Oyunu Neden Geliştiriyoruz?</h2>
+            <div class="quote-box">
                 "Aslında çok ani gelişti. Yaz tatili gelmişti ve yeterince vaktim vardı. En yakın arkadaşımın balık av malzemeleri dükkanında çalışıyor olması ve nasıl gerçekleştiğini bilmediğim bir beyin fırtınasıyla, benzer simülasyon oyunlarından sıyrılmak için <strong>müşterilere ürün tavsiye etme fikrine vuruldum</strong>. Direkt prototip çalışmalarına başladım ve konu buraya kadar geldi..."
             </div>
-
-            <div class="story-meta-row">
-                <span><i class="fas fa-user-edit"></i> <strong>Enes Çetin</strong> — Bağımsız Oyun Geliştirici</span>
-                <a href="../blog/steam-kapsul-tasarim-sureci.html" class="story-devlog-link">
-                    Steam kapsülleri ve görsel tasarım hikayesini oku <i class="fas fa-arrow-right"></i>
-                </a>
+            <div class="story-meta">
+                <span>Enes Çetin — Vexen Games</span>
+                <a href="../blog/fishing-store-simulator-ultimate-games-anlasmasi.html">Ultimate Games yayıncı duyurusunu oku →</a>
             </div>
         </section>
 
-        <!-- Gameplay GIF Showcase (4 Temel Döngü) -->
-        <section class="gameplay-section">
-            <div class="gameplay-intro">
-                <div class="section-label"><i class="fas fa-gamepad"></i> Oynanış Döngüsü</div>
-                <h2 class="section-title">Dükkanda Seni Neler Bekliyor?</h2>
-                <p>Oyunun temel mekaniklerini ve dükkan işletme dinamiklerini gösteren güncel oynanış kesitleri:</p>
-            </div>
+        <!-- Gameplay GIFs (2x2 Clean Grid) -->
+        <section class="page-section">
+            <div class="section-kicker">Oynanış Döngüsü</div>
+            <h2 class="section-h2">Dükkânda Seni Neler Bekliyor?</h2>
+            <p class="section-lead">Temel oynanış ve dükkan yönetimi mekaniklerinden kesitler.</p>
 
-            <div class="features-grid">
+            <div class="gameplay-grid">
+                <article class="gameplay-card">
+                    <img src="fishingstoresim/gifs/rafdizme.gif" alt="Sipariş Ver ve Rafları Doldur" loading="lazy">
+                    <div class="gameplay-card-body">
+                        <div class="gameplay-step">01 · Stok &amp; Dizilim</div>
+                        <h3>Sipariş Ver ve Rafları Doldur</h3>
+                        <p>Bilgisayarından kamış, makine, sahte yem ve aksesuar sipariş et. Kolileri aç, rafları doldur ve fiyatları ayarla.</p>
+                    </div>
+                </article>
 
-                <!-- 1. Sipariş Ver ve Rafları Doldur -->
-                <div class="feature-card">
-                    <div class="feature-media">
-                        <img src="fishingstoresim/gifs/rafdizme.gif" alt="Sipariş Ver ve Rafları Doldur Oynanış GIF" class="feature-gif" loading="lazy">
+                <article class="gameplay-card">
+                    <img src="fishingstoresim/gifs/tavsiye.gif" alt="Müşterilere Tavsiye Ver" loading="lazy">
+                    <div class="gameplay-card-body">
+                        <div class="gameplay-step">02 · Özel Mekanik</div>
+                        <h3>Müşterilere Tavsiye Ver</h3>
+                        <p>Kimi ilk kez olta alıyor, kimi göldeki dev turnanın peşinde. Doğru tavsiyelerle güven kazanıp satışları katla.</p>
                     </div>
-                    <div class="feature-content">
-                        <span class="feature-step-num"><i class="fas fa-boxes"></i> 1. Adım</span>
-                        <h3 class="feature-title">Sipariş Ver ve Rafları Doldur</h3>
-                        <p class="feature-desc">
-                            Bilgisayarından en popüler kamışları, makineleri, sahte yemleri ve aksesuarları sipariş et. Kapıya gelen kolileri aç, ürünleri raflara ve stantlara yerleştir, etiket fiyatlarını karlı şekilde ayarla.
-                        </p>
-                    </div>
-                </div>
+                </article>
 
-                <!-- 2. Müşterilere Tavsiye Ver ve Rehberlik Et -->
-                <div class="feature-card reverse">
-                    <div class="feature-media">
-                        <img src="fishingstoresim/gifs/tavsiye.gif" alt="Müşterilere Tavsiye Ver Oynanış GIF" class="feature-gif" loading="lazy">
+                <article class="gameplay-card">
+                    <img src="fishingstoresim/gifs/kasa.gif" alt="Kasaya Geç ve Satış Yap" loading="lazy">
+                    <div class="gameplay-card-body">
+                        <div class="gameplay-step">03 · Kasa &amp; Ödeme</div>
+                        <h3>Kasaya Geç ve Satış Yap</h3>
+                        <p>Ürünleri tara, nakit ve kart ödemelerini al, para üstünü hatasız verip memnuniyeti yüksek tut.</p>
                     </div>
-                    <div class="feature-content">
-                        <span class="feature-step-num"><i class="fas fa-comments"></i> 2. Adım (Özel Mekanik)</span>
-                        <h3 class="feature-title">Müşterilere Tavsiye Ver ve Rehberlik Et</h3>
-                        <p class="feature-desc">
-                            Dükkanına gelen her müşteri usta bir balıkçı değil! Kimi ilk defa oltayı eline alacak, kimi ise göldeki o dev turnanın peşinde. Bilgini konuşturarak müşterilerin güvenini kazan, dükkan itibarını ve satışlarını katla.
-                        </p>
-                    </div>
-                </div>
+                </article>
 
-                <!-- 3. Kasaya Geç ve Satış Yap -->
-                <div class="feature-card">
-                    <div class="feature-media">
-                        <img src="fishingstoresim/gifs/kasa.gif" alt="Kasaya Geç ve Satış Yap Oynanış GIF" class="feature-gif" loading="lazy">
+                <article class="gameplay-card">
+                    <img src="fishingstoresim/gifs/coop.gif" alt="Arkadaşlarınla Eşli Oyna" loading="lazy">
+                    <div class="gameplay-card-body">
+                        <div class="gameplay-step">04 · 1–4 Kişi Online</div>
+                        <h3>Arkadaşlarınla Eşli (Co-op) Oyna</h3>
+                        <p>Yoğun saatlere tek yetişmek zorunda değilsin. Biri kasada dururken diğeri kolileri taşıyıp rafları doldursun.</p>
                     </div>
-                    <div class="feature-content">
-                        <span class="feature-step-num"><i class="fas fa-cash-register"></i> 3. Adım</span>
-                        <h3 class="feature-title">Kasaya Geç ve Satış Yap</h3>
-                        <p class="feature-desc">
-                            Müşterilerin seçtiği ürünleri kasada tara, nakit ve kredi kartı ödemelerini al, para üstünü hatasız ver. Müşterileri bekletmeden memnuniyet puanını artır.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- 4. Arkadaşlarınla Eşli (Co-op) Oyna -->
-                <div class="feature-card reverse">
-                    <div class="feature-media">
-                        <img src="fishingstoresim/gifs/coop.gif" alt="Arkadaşlarınla Eşli Oyna Oynanış GIF" class="feature-gif" loading="lazy">
-                    </div>
-                    <div class="feature-content">
-                        <span class="feature-step-num"><i class="fas fa-users"></i> 4. Adım</span>
-                        <h3 class="feature-title">Arkadaşlarınla Eşli (Co-op) Oyna</h3>
-                        <p class="feature-desc">
-                            Tüm siparişlere tek başına yetişmek zorunda değilsin! Arkadaşlarını davet et; biri kasada ödeme alırken diğeri kapıdaki kolileri taşısın ve boşalan rafları anında doldursun.
-                        </p>
-                    </div>
-                </div>
-
+                </article>
             </div>
         </section>
 
-        <!-- Technical Specs Summary -->
-        <section class="specs-section">
-            <div class="section-label"><i class="fas fa-code"></i> Teknik Altyapı</div>
-            <h2 class="section-title">Oyun Mimarisi & Özellikler</h2>
+        <!-- Specs -->
+        <section class="page-section">
+            <div class="section-kicker">Teknik Özet</div>
+            <h2 class="section-h2">Oyun Bilgileri</h2>
 
             <div class="specs-grid">
                 <div class="spec-item">
-                    <div class="spec-icon"><i class="fab fa-windows"></i></div>
-                    <div class="spec-info">
+                    <div class="spec-icon"><i class="fab fa-steam"></i></div>
+                    <div>
                         <div class="spec-title">Platform</div>
-                        <div class="spec-val"><a href="https://store.steampowered.com/app/3229720/Fishing_Store_Simulator/" target="_blank" rel="noopener noreferrer" style="color: var(--primary); text-decoration: none; display: inline-flex; align-items: center; gap: 5px;">PC / Steam <i class="fas fa-external-link-alt" style="font-size: 0.75rem;"></i></a></div>
+                        <div class="spec-val"><a href="https://store.steampowered.com/app/3229720/Fishing_Store_Simulator/" target="_blank" rel="noopener noreferrer">PC / Steam ↗</a></div>
                     </div>
                 </div>
                 <div class="spec-item">
-                    <div class="spec-icon" style="background: var(--bg-card) !important; border: 1px solid var(--border); padding: 6px;">
-                        <img src="../blog/images/vexengames/vexen-mark-dark.webp" alt="Vexen Games" class="logo-on-light" width="261" height="530" style="height: 100%; width: auto; object-fit: contain;">
-                        <img src="../blog/images/vexengames/vexen-mark-light.webp" alt="Vexen Games" class="logo-on-dark" width="261" height="530" style="height: 100%; width: auto; object-fit: contain;">
-                    </div>
-                    <div class="spec-info">
+                    <div class="spec-icon" style="padding: 0.35rem;"><img src="../blog/images/vexengames/vexen-mark-light.webp" alt="Vexen Games" width="261" height="530"></div>
+                    <div>
                         <div class="spec-title">Geliştirici</div>
-                        <div class="spec-val"><a href="https://vexengames.com" target="_blank" rel="noopener noreferrer" style="color: var(--primary); text-decoration: none; display: inline-flex; align-items: center; gap: 5px;">Vexen Games <i class="fas fa-external-link-alt" style="font-size: 0.75rem;"></i></a></div>
+                        <div class="spec-val"><a href="https://vexengames.com" target="_blank" rel="noopener noreferrer">Vexen Games ↗</a></div>
                     </div>
                 </div>
                 <div class="spec-item">
-                    <div class="spec-icon" style="background: #ffffff !important; border: 1px solid var(--border); padding: 4px;"><img src="../blog/images/ultimategames/ultimate-games-logo.webp" alt="Ultimate Games" width="32" height="26" style="width: 100%; height: auto; object-fit: contain;"></div>
-                    <div class="spec-info">
+                    <div class="spec-icon light-badge"><img src="../blog/images/ultimategames/ultimate-games-logo.webp" alt="Ultimate Games" width="800" height="657"></div>
+                    <div>
                         <div class="spec-title">Yayıncı</div>
-                        <div class="spec-val"><a href="../blog/fishing-store-simulator-ultimate-games-anlasmasi.html" style="color: var(--dark); text-decoration: none;">Ultimate Games S.A.</a></div>
+                        <div class="spec-val"><a href="../blog/fishing-store-simulator-ultimate-games-anlasmasi.html">Ultimate Games S.A.</a></div>
                     </div>
                 </div>
                 <div class="spec-item">
                     <div class="spec-icon"><i class="fas fa-cube"></i></div>
-                    <div class="spec-info">
-                        <div class="spec-title">Oyun Motoru</div>
-                        <div class="spec-val">Unity (URP) & C#</div>
+                    <div>
+                        <div class="spec-title">Motor</div>
+                        <div class="spec-val">Unity (URP) &amp; C#</div>
                     </div>
                 </div>
                 <div class="spec-item">
                     <div class="spec-icon"><i class="fas fa-users"></i></div>
-                    <div class="spec-info">
-                        <div class="spec-title">Oyuncu Sayısı</div>
-                        <div class="spec-val">1 - 4 Kişi Eşzamanlı Co-op</div>
+                    <div>
+                        <div class="spec-title">Oyuncu</div>
+                        <div class="spec-val">1–4 Kişi Online Co-op</div>
                     </div>
                 </div>
                 <div class="spec-item">
                     <div class="spec-icon"><i class="fas fa-store"></i></div>
-                    <div class="spec-info">
-                        <div class="spec-title">Oyun Türü</div>
-                        <div class="spec-val">FPS Dükkan Yönetimi / Tycoon</div>
+                    <div>
+                        <div class="spec-title">Tür</div>
+                        <div class="spec-val">FPS Dükkân Simülasyonu</div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Steam Wishlist CTA Section -->
-        <section class="steam-cta-section">
-            <div class="steam-cta-card">
-                <div class="steam-cta-content">
-                    <div class="steam-cta-badge"><i class="fab fa-steam"></i> Steam mağazası</div>
-                    <h2>Fishing Store Simulator'ı İstek Listene Ekle!</h2>
-                    <p>Oyunumuz resmi olarak Steam mağazasında yerini aldı. İstek listene ekleyerek çıkış gününde hemen haberdar olabilir ve bağımsız oyun geliştirme sürecimize en büyük desteği sağlayabilirsin.</p>
-                    <div class="steam-cta-actions">
-                        <a href="https://store.steampowered.com/app/3229720/Fishing_Store_Simulator/" target="_blank" rel="noopener noreferrer" class="steam-cta-btn-primary">
-                            <i class="fab fa-steam"></i> Steam'de İstek Listesine Ekle
-                        </a>
-                        <a href="../blog/steam-kapsul-tasarim-sureci.html" class="steam-cta-btn-secondary">
-                            <i class="fas fa-book-open"></i> Kapsül Devlog'unu Oku
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Archive Screenshots Gallery -->
-        <section class="archive-gallery-section" id="screenshots">
-            <div class="gallery-header">
-                <div class="section-label"><i class="fas fa-images"></i> Geliştirme Arşivi</div>
-                <h2 class="section-title">Erken Aşama Ekran Görüntüleri</h2>
-                <p>Oyunun geliştirme sürecine ait ekran görüntüleri (Büyütmek için görsellere tıklayabilirsiniz):</p>
-            </div>
+        <!-- Archive Screenshots (Kept at bottom) -->
+        <section class="page-section" id="screenshots">
+            <div class="section-kicker">Geliştirme Arşivi</div>
+            <h2 class="section-h2">Erken Aşama Ekran Görüntüleri</h2>
+            <p class="section-lead">Geliştirme sürecinden eski kareler (Büyütmek için tıklayabilirsiniz).</p>
 
             <div class="screenshots-grid">
-                <div class="screen-thumb-card"><img src="fishingstoresim/1.png" alt="Ekran Görüntüsü 1" loading="lazy"></div>
-                <div class="screen-thumb-card"><img src="fishingstoresim/2.png" alt="Ekran Görüntüsü 2" loading="lazy"></div>
-                <div class="screen-thumb-card"><img src="fishingstoresim/3.png" alt="Ekran Görüntüsü 3" loading="lazy"></div>
-                <div class="screen-thumb-card"><img src="fishingstoresim/4.png" alt="Ekran Görüntüsü 4" loading="lazy"></div>
-                <div class="screen-thumb-card"><img src="fishingstoresim/5.png" alt="Ekran Görüntüsü 5" loading="lazy"></div>
-                <div class="screen-thumb-card"><img src="fishingstoresim/6.png" alt="Ekran Görüntüsü 6" loading="lazy"></div>
-                <div class="screen-thumb-card"><img src="fishingstoresim/7.png" alt="Ekran Görüntüsü 7" loading="lazy"></div>
-                <div class="screen-thumb-card"><img src="fishingstoresim/8.png" alt="Ekran Görüntüsü 8" loading="lazy"></div>
-                <div class="screen-thumb-card"><img src="fishingstoresim/9.png" alt="Ekran Görüntüsü 9" loading="lazy"></div>
-                <div class="screen-thumb-card"><img src="fishingstoresim/10.png" alt="Ekran Görüntüsü 10" loading="lazy"></div>
-                <div class="screen-thumb-card"><img src="fishingstoresim/11.png" alt="Ekran Görüntüsü 11" loading="lazy"></div>
-                <div class="screen-thumb-card"><img src="fishingstoresim/12.png" alt="Ekran Görüntüsü 12" loading="lazy"></div>
-                <div class="screen-thumb-card"><img src="fishingstoresim/13.png" alt="Ekran Görüntüsü 13" loading="lazy"></div>
-                <div class="screen-thumb-card"><img src="fishingstoresim/14.png" alt="Ekran Görüntüsü 14" loading="lazy"></div>
-                <div class="screen-thumb-card"><img src="fishingstoresim/15.png" alt="Ekran Görüntüsü 15" loading="lazy"></div>
-                <div class="screen-thumb-card"><img src="fishingstoresim/16.png" alt="Ekran Görüntüsü 16" loading="lazy"></div>
-                <div class="screen-thumb-card"><img src="fishingstoresim/17.png" alt="Ekran Görüntüsü 17" loading="lazy"></div>
-                <div class="screen-thumb-card"><img src="fishingstoresim/18.png" alt="Ekran Görüntüsü 18" loading="lazy"></div>
-                <div class="screen-thumb-card"><img src="fishingstoresim/19.png" alt="Ekran Görüntüsü 19" loading="lazy"></div>
-                <div class="screen-thumb-card"><img src="fishingstoresim/20.png" alt="Ekran Görüntüsü 20" loading="lazy"></div>
+                <div class="screen-thumb-card" data-caption="Ekran Görüntüsü 1"><img src="fishingstoresim/1.png" alt="Ekran Görüntüsü 1" loading="lazy"></div>
+                <div class="screen-thumb-card" data-caption="Ekran Görüntüsü 2"><img src="fishingstoresim/2.png" alt="Ekran Görüntüsü 2" loading="lazy"></div>
+                <div class="screen-thumb-card" data-caption="Ekran Görüntüsü 3"><img src="fishingstoresim/3.png" alt="Ekran Görüntüsü 3" loading="lazy"></div>
+                <div class="screen-thumb-card" data-caption="Ekran Görüntüsü 4"><img src="fishingstoresim/4.png" alt="Ekran Görüntüsü 4" loading="lazy"></div>
+                <div class="screen-thumb-card" data-caption="Ekran Görüntüsü 5"><img src="fishingstoresim/5.png" alt="Ekran Görüntüsü 5" loading="lazy"></div>
+                <div class="screen-thumb-card" data-caption="Ekran Görüntüsü 6"><img src="fishingstoresim/6.png" alt="Ekran Görüntüsü 6" loading="lazy"></div>
+                <div class="screen-thumb-card" data-caption="Ekran Görüntüsü 7"><img src="fishingstoresim/7.png" alt="Ekran Görüntüsü 7" loading="lazy"></div>
+                <div class="screen-thumb-card" data-caption="Ekran Görüntüsü 8"><img src="fishingstoresim/8.png" alt="Ekran Görüntüsü 8" loading="lazy"></div>
+                <div class="screen-thumb-card" data-caption="Ekran Görüntüsü 9"><img src="fishingstoresim/9.png" alt="Ekran Görüntüsü 9" loading="lazy"></div>
+                <div class="screen-thumb-card" data-caption="Ekran Görüntüsü 10"><img src="fishingstoresim/10.png" alt="Ekran Görüntüsü 10" loading="lazy"></div>
+                <div class="screen-thumb-card" data-caption="Ekran Görüntüsü 11"><img src="fishingstoresim/11.png" alt="Ekran Görüntüsü 11" loading="lazy"></div>
+                <div class="screen-thumb-card" data-caption="Ekran Görüntüsü 12"><img src="fishingstoresim/12.png" alt="Ekran Görüntüsü 12" loading="lazy"></div>
+                <div class="screen-thumb-card" data-caption="Ekran Görüntüsü 13"><img src="fishingstoresim/13.png" alt="Ekran Görüntüsü 13" loading="lazy"></div>
+                <div class="screen-thumb-card" data-caption="Ekran Görüntüsü 14"><img src="fishingstoresim/14.png" alt="Ekran Görüntüsü 14" loading="lazy"></div>
+                <div class="screen-thumb-card" data-caption="Ekran Görüntüsü 15"><img src="fishingstoresim/15.png" alt="Ekran Görüntüsü 15" loading="lazy"></div>
+                <div class="screen-thumb-card" data-caption="Ekran Görüntüsü 16"><img src="fishingstoresim/16.png" alt="Ekran Görüntüsü 16" loading="lazy"></div>
+                <div class="screen-thumb-card" data-caption="Ekran Görüntüsü 17"><img src="fishingstoresim/17.png" alt="Ekran Görüntüsü 17" loading="lazy"></div>
+                <div class="screen-thumb-card" data-caption="Ekran Görüntüsü 18"><img src="fishingstoresim/18.png" alt="Ekran Görüntüsü 18" loading="lazy"></div>
+                <div class="screen-thumb-card" data-caption="Ekran Görüntüsü 19"><img src="fishingstoresim/19.png" alt="Ekran Görüntüsü 19" loading="lazy"></div>
+                <div class="screen-thumb-card" data-caption="Ekran Görüntüsü 20"><img src="fishingstoresim/20.png" alt="Ekran Görüntüsü 20" loading="lazy"></div>
             </div>
         </section>
 
     </main>
 
-    <!-- Lightbox Modal -->
-    <div id="lightboxModal" class="lightbox-modal">
-        <span class="lightbox-close" title="Kapat">&times;</span>
-        <img class="lightbox-img" id="lightboxImg" alt="Büyütülmüş Görsel">
-        <div id="lightboxCaption" class="lightbox-caption"></div>
-    </div>
-
     <footer class="site-footer">
-        <div class="wrap footer-content">
-            <p class="meta">© 2026 Enes Çetin</p>
+        <div class="wrap footer-inner">
+            <p class="footer-copy">© 2026 Enes Çetin</p>
             <div class="footer-links">
                 <a href="https://vexengames.com" target="_blank" rel="noopener noreferrer">Vexen Games</a>
                 <a href="https://github.com/en3xys" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -369,31 +279,12 @@
         </div>
     </footer>
 
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const modal = document.getElementById('lightboxModal');
-            const modalImg = document.getElementById('lightboxImg');
-            const captionText = document.getElementById('lightboxCaption');
-            const closeBtn = document.querySelector('.lightbox-close');
+    <div id="lightboxModal" class="lightbox-modal">
+        <span class="lightbox-close" title="Kapat">&times;</span>
+        <img class="lightbox-img" id="lightboxImg" alt="Büyütülmüş Görsel">
+        <div id="lightboxCaption" class="lightbox-caption"></div>
+    </div>
 
-            document.querySelectorAll('.screen-thumb-card').forEach((card, index) => {
-                card.addEventListener('click', () => {
-                    const img = card.querySelector('img');
-                    modal.style.display = 'flex';
-                    modalImg.src = img.src;
-                    captionText.textContent = `Ekran Görüntüsü ${index + 1}`;
-                });
-            });
-
-            closeBtn.addEventListener('click', () => { modal.style.display = 'none'; });
-            modal.addEventListener('click', (e) => {
-                if (e.target === modal) modal.style.display = 'none';
-            });
-            document.addEventListener('keydown', (e) => {
-                if (e.key === 'Escape') modal.style.display = 'none';
-            });
-        });
-    </script>
-
+    <script src="../js/cinematic.js"></script>
 </body>
 </html>

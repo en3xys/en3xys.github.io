@@ -50,24 +50,14 @@
     <link rel="icon" type="image/png" href="../img/logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="../css/site.css">
-    <link rel="stylesheet" href="../css/theme.css">
-    <script src="../js/theme.js"></script>
-
-    <style>
-        main {
-            max-width: 860px;
-            margin: 40px auto 70px auto;
-            padding: 0 20px;
-        }
-    </style>
+    <link rel="stylesheet" href="../css/cinematic.css">
 </head>
 <body>
-
     <a class="skip-link" href="#main">İçeriğe geç</a>
-    <header class="site-header">
+
+    <header class="site-header" id="siteHeader">
         <div class="wrap topbar">
             <a class="wordmark" href="../index.html" aria-label="Enes Çetin, ana sayfa">
                 <svg class="wordmark-mark" viewBox="92 89 328 328" aria-hidden="true">
@@ -82,44 +72,35 @@
                 Enes Çetin
             </a>
             <nav class="site-nav" aria-label="Ana menü">
-                <a href="../index.html#projects">Projeler</a>
-                <a href="../blog/index.html">Blog</a>
+                <a href="../index.html#games">Oyunlar</a>
+                <a href="index.html" aria-current="page">Blog</a>
                 <a href="../about.html">Hakkımda</a>
                 <a href="../contact.html">İletişim</a>
             </nav>
-            <button class="theme-switch" id="themeToggle" type="button" aria-label="Temayı değiştir"></button>
         </div>
     </header>
 
-    <main id="main" tabindex="-1">
-        <a href="index.html" class="back-link">
-            <i class="fas fa-arrow-left"></i> Tüm Blog Yazılarına Dön
-        </a>
-
-        <article class="article-card">
-            <div class="post-header">
-                <div class="post-tags">
-                    <span class="tag-pill"><i class="fas fa-fish"></i> Fishing Store Simulator</span>
-                    <span class="tag-pill"><i class="fas fa-code"></i> Devlog</span>
-                    <span class="tag-pill"><i class="fas fa-lightbulb"></i> Işıklandırma</span>
-                    <span class="tag-pill"><i class="fas fa-cube"></i> Unity</span>
-                </div>
-
-                <h1 class="post-title">AO, God Rays ve Local Volume ile Çok Daha Kaliteli ve Sıcak Bir Işıklandırma Hazırlamak</h1>
-
-                <div class="post-meta">
-                    <span class="meta-item"><i class="fas fa-user-edit"></i> Enes Çetin</span>
-                    <span class="meta-item"><i class="fas fa-calendar-alt"></i> 10 Ekim 2026</span>
-                    <span class="meta-item"><i class="fas fa-clock"></i> 2 dk okuma</span>
-                </div>
+    <section class="page-hero" aria-labelledby="post-title">
+        <img src="images/fishingstoresim/Lightning/5.webp" alt="" class="page-hero-bg" width="1920" height="1080" fetchpriority="high" aria-hidden="true">
+        <div class="page-hero-scrim" aria-hidden="true"></div>
+        <div class="wrap-article">
+            <a href="index.html" class="back-link"><i class="fas fa-arrow-left"></i> Tüm Yazılara Dön</a>
+            <div class="post-tags">
+                <span class="tag-pill"><i class="fas fa-fish"></i> Fishing Store Simulator</span>
+                <span class="tag-pill"><i class="fas fa-lightbulb"></i> Işıklandırma</span>
+                <span class="tag-pill"><i class="fas fa-cube"></i> Unity</span>
             </div>
-
-            <!-- Featured Header Image -->
-            <div class="featured-image-wrapper">
-                <img src="images/fishingstoresim/Lightning/5.webp" alt="Local Volume ve AO ile Sıcak İç Mekan Işıklandırması" class="featured-image" width="1920" height="1080" fetchpriority="high">
-                <div class="image-caption">Local Volume, AO ve God Rays sonrası ortaya çıkan sıcak ve dengeli iç mekan atmosferi</div>
+            <h1 id="post-title">AO, God Rays ve Local Volume ile Çok Daha Kaliteli ve Sıcak Bir Işıklandırma Hazırlamak</h1>
+            <div class="post-meta">
+                <span class="meta-item"><i class="fas fa-user-edit"></i> Enes Çetin</span>
+                <span class="meta-item"><i class="fas fa-calendar-alt"></i> 10 Ekim 2026</span>
+                <span class="meta-item"><i class="fas fa-clock"></i> 2 dk okuma</span>
             </div>
+        </div>
+    </section>
 
+    <main id="main" tabindex="-1" class="wrap-article article-main">
+        <article>
             <div class="article-content">
                 <p>
                     Oyunun başından beri düzenli olarak ışıklar konusunda ilerleme kaydetmeye çalışıyorum ancak iç mekan ışıklandırması bir türlü tatmin etmiyordu. Rakip oyunlarda gördüğüm aydınlık iç mekanların yanında bizim oyun inanılmaz soğuk ve cansız duruyordu. <strong>Mixed Lighting, yoğun ışıklar vb. bir sürü çözüm denedim</strong> ama nedense <strong>Local Volume</strong> kullanmayı inatla reddetmiştim. Geliştirici arkadaşlarım ve diğer oyunların bu mekanikten yararlandığını görünce ben de kullanmak istedim. Sonuçtan pek ümitli değildim ancak inanılmaz tatmin etti, hiç bu kadar iyi olacağını düşünmemiştim. Aslında beni mutsuz eden bu eksiklik başucumdaymış fakat ben kaçıyormuşum.
@@ -129,10 +110,9 @@
                     "Aslında beni mutsuz eden bu eksiklik başucumdaymış fakat ben kaçıyormuşum."
                 </div>
 
-                <!-- Eski ve Yeni Hızlı Kıyaslama Kutusu -->
                 <div class="spotlight-comparison">
                     <div class="sc-header">
-                        <i class="fas fa-exchange-alt"></i> Hızlı Kıyaslama: Sıfır Işık vs. Local Volume & AO
+                        <i class="fas fa-exchange-alt"></i> Hızlı Kıyaslama: Sıfır Işık vs. Local Volume &amp; AO
                     </div>
                     <div class="sc-grid">
                         <div class="sc-item" data-full="images/fishingstoresim/Lightning/8.webp" data-caption="Eski Hali (Sıfır Işık): Local Volume öncesi donuk ve soğuk iç mekan">
@@ -156,13 +136,11 @@
                     Bu sistemi kesinlikle ilerideki oyunlarımda uygulamayı düşünüyorum. Gerçekten inanılmaz hızlı ve güzel sonuçlar verdi.
                 </p>
 
-                <!-- Pinterest / Masonry Gallery (Tüm 8 Görsel) -->
                 <div class="showcase-section">
                     <h3><i class="fas fa-images"></i> Geliştirme Sürecinden Kareler ve İnceleme</h3>
                     <p class="sub">Tüm ışıklandırma testleri, cam yansımaları ve karşılaştırma kareleri (Büyütmek için görsellere tıklayabilirsiniz):</p>
-                    
+
                     <div class="masonry-gallery">
-                        <!-- 1. Dış Mekan Genel -->
                         <div class="masonry-card" data-caption="Dış Mekan Aydınlatması: Dış mekandan rastgele bir kare, çevre ışığı ve gölgeler.">
                             <img src="images/fishingstoresim/Lightning/1.webp" alt="Dış Mekan Aydınlatması" loading="lazy" width="1920" height="1080">
                             <div class="masonry-info">
@@ -171,7 +149,6 @@
                             </div>
                         </div>
 
-                        <!-- 2. Camdaki Yansımalar -->
                         <div class="masonry-card" data-caption="Camdaki Yansımalar: Reflection Probe ile vitrin camlarında ağaç ve gökyüzü yansımaları.">
                             <img src="images/fishingstoresim/Lightning/2.webp" alt="Camdaki Yansımalar - Reflection Probe" loading="lazy" width="1920" height="1080">
                             <div class="masonry-info">
@@ -180,7 +157,6 @@
                             </div>
                         </div>
 
-                        <!-- 3. Local Volume Dışarıdan Çekim -->
                         <div class="masonry-card" data-caption="Local Volume Etkisi (Dışarıdan): Kapıdan içeri bakıldığında mağaza içi aydınlık hacmin etkisi.">
                             <img src="images/fishingstoresim/Lightning/3.webp" alt="Local Volume Dışarıdan Çekim" loading="lazy" width="1920" height="1080">
                             <div class="masonry-info">
@@ -189,7 +165,6 @@
                             </div>
                         </div>
 
-                        <!-- 4. Local Volume İçeriden Çekim -->
                         <div class="masonry-card" data-caption="Local Volume Etkisi (İçeriden): İçeriden çekimde ışıklandırma hacminin duvar ve zemin tonlarına katkısı.">
                             <img src="images/fishingstoresim/Lightning/4.webp" alt="Local Volume İçeriden Çekim" loading="lazy" width="1920" height="1080">
                             <div class="masonry-info">
@@ -198,7 +173,6 @@
                             </div>
                         </div>
 
-                        <!-- 5. Genel İç Mekan -->
                         <div class="masonry-card" data-caption="İç Mekan Genel Görünüm: Tavan aydınlatması, Ambient Occlusion ve God Rays dengesi.">
                             <img src="images/fishingstoresim/Lightning/5.webp" alt="İç Mekan Sıcak Işıklandırma" loading="lazy" width="1920" height="1080">
                             <div class="masonry-info">
@@ -207,16 +181,14 @@
                             </div>
                         </div>
 
-                        <!-- 6. Çalışma & Bilgisayar Alanı -->
                         <div class="masonry-card" data-caption="Kasa & Çalışma Alanı: Bilgisayar köşesindeki köşe gölgeleri ve Ambient Occlusion derinliği.">
                             <img src="images/fishingstoresim/Lightning/6.webp" alt="İç Mekan Bilgisayar ve Raf Alanı" loading="lazy" width="1920" height="1080">
                             <div class="masonry-info">
-                                <span class="masonry-title">Kasa & Bilgisayar Köşesi</span>
+                                <span class="masonry-title">Kasa &amp; Bilgisayar Köşesi</span>
                                 <span class="masonry-badge">İç Mekan</span>
                             </div>
                         </div>
 
-                        <!-- 7. Eski Dış Mekan -->
                         <div class="masonry-card" data-caption="Eski Dış Mekan (Kıyaslama): Eski sistemde sert ışık ve gölgelerle kaydedilmiş dış çekim.">
                             <img src="images/fishingstoresim/Lightning/7.webp" alt="Eski Dış Mekan Çekimi" loading="lazy" width="1920" height="1080">
                             <div class="masonry-info">
@@ -225,7 +197,6 @@
                             </div>
                         </div>
 
-                        <!-- 8. Eski İç Mekan Sıfır Işık -->
                         <div class="masonry-card" data-caption="Eski İç Mekan (Sıfır Işık): Kıyaslanması için eskiden çekilmiş, içeride sıfır ışıkla oluşan karanlık ve soğuk görüntü.">
                             <img src="images/fishingstoresim/Lightning/8.webp" alt="Eski İç Mekan Sıfır Işık" loading="lazy" width="1920" height="1080">
                             <div class="masonry-info">
@@ -235,22 +206,19 @@
                         </div>
                     </div>
                 </div>
-
             </div>
 
-            <!-- Blog Post Navigation (Önceki & Sonraki Yazı) -->
             <div class="post-nav-container">
                 <a href="fishing-store-simulator-steam-magazasi-yayinda.html" class="post-nav-card">
-                    <span class="post-nav-label">Sonraki Devlog Yazısı <i class="fas fa-arrow-right"></i></span>
+                    <span class="post-nav-label">Sonraki Devlog <i class="fas fa-arrow-right"></i></span>
                     <span class="post-nav-title">Fishing Store Simulator Steam Mağazası Yayında!</span>
                 </a>
                 <a href="steam-kapsul-tasarim-sureci.html" class="post-nav-card">
-                    <span class="post-nav-label"><i class="fas fa-arrow-left"></i> Önceki Devlog Yazısı</span>
+                    <span class="post-nav-label"><i class="fas fa-arrow-left"></i> Önceki Devlog</span>
                     <span class="post-nav-title">Steam Kapsül Tasarım Süreci ve 'AI Slop' Mücadelesi</span>
                 </a>
             </div>
 
-            <!-- Project Navigation CTA -->
             <div class="project-link-card">
                 <div class="plc-info">
                     <h4>Fishing Store Simulator'ı Keşfedin</h4>
@@ -261,18 +229,18 @@
                         <i class="fab fa-steam"></i> Steam'de İncele
                     </a>
                     <a href="../projects/fishingstoresim.html" class="plc-btn">
-                        <i class="fas fa-external-link-alt"></i> Proje Detayları
+                        Proje Detayları →
                     </a>
                 </div>
             </div>
-
         </article>
     </main>
 
     <footer class="site-footer">
-        <div class="wrap footer-content">
-            <p class="meta">© 2026 Enes Çetin</p>
+        <div class="wrap footer-inner">
+            <p class="footer-copy">© 2026 Enes Çetin</p>
             <div class="footer-links">
+                <a href="https://vexengames.com" target="_blank" rel="noopener noreferrer">Vexen Games</a>
                 <a href="https://github.com/en3xys" target="_blank" rel="noopener noreferrer">GitHub</a>
                 <a href="https://www.linkedin.com/in/enes-%C3%A7etin-363b74324/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                 <a href="https://play.google.com/store/apps/dev?id=6855907188560115347" target="_blank" rel="noopener noreferrer">Google Play</a>
@@ -282,54 +250,12 @@
         </div>
     </footer>
 
-    <!-- Lightbox Modal -->
     <div id="lightboxModal" class="lightbox-modal">
         <span class="lightbox-close" title="Kapat">&times;</span>
         <img class="lightbox-img" id="lightboxImg" alt="Büyütülmüş Görsel">
         <div id="lightboxCaption" class="lightbox-caption"></div>
     </div>
 
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const modal = document.getElementById('lightboxModal');
-            const modalImg = document.getElementById('lightboxImg');
-            const captionText = document.getElementById('lightboxCaption');
-            const closeBtn = document.querySelector('.lightbox-close');
-
-            function openLightbox(src, caption) {
-                modal.style.display = 'flex';
-                modalImg.src = src;
-                captionText.textContent = caption || '';
-            }
-
-            // Masonry cards click
-            document.querySelectorAll('.masonry-card').forEach(card => {
-                card.addEventListener('click', () => {
-                    const img = card.querySelector('img');
-                    const caption = card.getAttribute('data-caption') || card.querySelector('.masonry-title')?.textContent || '';
-                    openLightbox(img.src, caption);
-                });
-            });
-
-            // Spotlight comparison items click
-            document.querySelectorAll('.sc-item').forEach(item => {
-                item.addEventListener('click', () => {
-                    const fullSrc = item.getAttribute('data-full') || item.querySelector('img').src;
-                    const caption = item.getAttribute('data-caption') || '';
-                    openLightbox(fullSrc, caption);
-                });
-            });
-
-            // Close lightbox actions
-            closeBtn.addEventListener('click', () => { modal.style.display = 'none'; });
-            modal.addEventListener('click', (e) => {
-                if (e.target === modal) modal.style.display = 'none';
-            });
-            document.addEventListener('keydown', (e) => {
-                if (e.key === 'Escape') modal.style.display = 'none';
-            });
-        });
-    </script>
-
+    <script src="../js/cinematic.js"></script>
 </body>
 </html>

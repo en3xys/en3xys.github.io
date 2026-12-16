@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog & Geliştirici Günlüğü | Enes Çetin</title>
-    <meta name="description" content="Enes Çetin - Geliştirici Günlüğü ve Blog. Oyun geliştirme, mobil projeler, tasarım süreçleri ve bağımsız yapımcılık üzerine düşünceler.">
+    <title>Blog &amp; Geliştirici Günlüğü | Enes Çetin</title>
+    <meta name="description" content="Enes Çetin - Geliştirici Günlüğü ve Blog. Oyun geliştirme, Vexen Games, tasarım süreçleri ve Steam deneyimleri.">
     <meta name="author" content="Enes Çetin">
     <meta name="google-site-verification" content="TQxXKDguKToObDTY3gqACdXx5j2RQaTUSalGz2P1AHY">
     <link rel="canonical" href="https://enescetin.net/blog/">
@@ -12,17 +12,17 @@
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://enescetin.net/blog/">
-    <meta property="og:title" content="Blog & Geliştirici Günlüğü | Enes Çetin">
-    <meta property="og:description" content="Oyun geliştirme, mobil projeler ve tasarım süreçlerinden samimi notlar.">
-    <meta property="og:image" content="https://enescetin.net/img/LogomYatay.jpg">
+    <meta property="og:title" content="Blog &amp; Geliştirici Günlüğü | Enes Çetin">
+    <meta property="og:description" content="Oyun geliştirme, Vexen Games ve tasarım süreçlerinden samimi notlar.">
+    <meta property="og:image" content="https://enescetin.net/blog/images/ultimategames/fss-bg.webp">
     <meta property="og:locale" content="tr_TR">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://enescetin.net/blog/">
-    <meta name="twitter:title" content="Blog & Geliştirici Günlüğü | Enes Çetin">
-    <meta name="twitter:description" content="Oyun geliştirme, mobil projeler ve tasarım süreçlerinden samimi notlar.">
-    <meta name="twitter:image" content="https://enescetin.net/img/LogomYatay.jpg">
+    <meta name="twitter:title" content="Blog &amp; Geliştirici Günlüğü | Enes Çetin">
+    <meta name="twitter:description" content="Oyun geliştirme, Vexen Games ve tasarım süreçlerinden samimi notlar.">
+    <meta name="twitter:image" content="https://enescetin.net/blog/images/ultimategames/fss-bg.webp">
 
     <!-- Schema.org Structured Data (JSON-LD) -->
     <script type="application/ld+json">
@@ -42,47 +42,14 @@
     <link rel="icon" type="image/png" href="../img/logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="../css/site.css">
-    <link rel="stylesheet" href="../css/theme.css">
-    <script src="../js/theme.js"></script>
-
-    <style>
-        main {
-            max-width: 1040px;
-            margin: 40px auto 70px auto;
-            padding: 0 20px;
-        }
-        .empty-state {
-            display: none;
-            text-align: center;
-            padding: 60px 20px;
-            background: var(--bg-card);
-            border: 1px dashed var(--border);
-            border-radius: 12px;
-            margin-top: 20px;
-        }
-        .empty-state i {
-            font-size: 2.5rem;
-            color: var(--text-muted);
-            margin-bottom: 12px;
-        }
-        .empty-state h3 {
-            font-size: 1.15rem;
-            color: var(--dark);
-            margin-bottom: 4px;
-        }
-        .empty-state p {
-            color: var(--text-muted);
-            font-size: 0.9rem;
-        }
-    </style>
+    <link rel="stylesheet" href="../css/cinematic.css">
 </head>
 <body>
-
     <a class="skip-link" href="#main">İçeriğe geç</a>
-    <header class="site-header">
+
+    <header class="site-header" id="siteHeader">
         <div class="wrap topbar">
             <a class="wordmark" href="../index.html" aria-label="Enes Çetin, ana sayfa">
                 <svg class="wordmark-mark" viewBox="92 89 328 328" aria-hidden="true">
@@ -97,24 +64,27 @@
                 Enes Çetin
             </a>
             <nav class="site-nav" aria-label="Ana menü">
-                <a href="../index.html#projects">Projeler</a>
-                <a href="../blog/index.html" aria-current="page">Blog</a>
+                <a href="../index.html#games">Oyunlar</a>
+                <a href="index.html" aria-current="page">Blog</a>
                 <a href="../about.html">Hakkımda</a>
                 <a href="../contact.html">İletişim</a>
             </nav>
-            <button class="theme-switch" id="themeToggle" type="button" aria-label="Temayı değiştir"></button>
         </div>
     </header>
 
-    <main id="main" tabindex="-1">
-        <section class="blog-hero">
-            <p class="meta page-kicker">Yazı arşivi</p>
-            <h1>Geliştirici günlüğü</h1>
-            <p>Projelerimin mutfağından perde arkası deneyimler, tasarım süreçleri, Steam istatistikleri ve teknik notlar.</p>
-        </section>
+    <section class="page-hero compact" aria-labelledby="blog-title">
+        <img src="images/ultimategames/fss-bg.webp" alt="" class="page-hero-bg" width="1438" height="810" fetchpriority="high" aria-hidden="true">
+        <div class="page-hero-scrim" aria-hidden="true"></div>
+        <div class="wrap">
+            <p class="page-kicker">Yazı Arşivi · 7 Devlog</p>
+            <h1 id="blog-title">Geliştirici Günlüğü</h1>
+            <p class="page-hero-lead">Oyunların mutfağından perde arkası notlar, Steam rakamları ve Vexen Games güncellemeleri.</p>
+        </div>
+    </section>
 
+    <main id="main" tabindex="-1" class="wrap blog-main">
         <!-- Tag Filters -->
-        <section class="filter-section">
+        <section class="filter-section" aria-label="Etiket filtreleri">
             <button class="filter-btn active" aria-pressed="true" data-filter="all">
                 <i class="fas fa-th-large"></i> Tümü
             </button>
@@ -126,9 +96,6 @@
             </button>
             <button class="filter-btn" aria-pressed="false" data-filter="thecaseroom">
                 <i class="fas fa-folder-open"></i> The Case Room
-            </button>
-            <button class="filter-btn" aria-pressed="false" data-filter="devlog">
-                <i class="fas fa-code"></i> Devlog
             </button>
             <button class="filter-btn" aria-pressed="false" data-filter="steam">
                 <i class="fab fa-steam"></i> Steam
@@ -144,7 +111,7 @@
         <!-- Blog Posts Grid -->
         <div class="blog-grid" id="blogGrid">
 
-            <!-- Post 7: İkinci Oyunumuz The Case Room -->
+            <!-- Post 7: The Case Room -->
             <a href="ikinci-oyunumuz-the-case-room.html" class="blog-card" data-tags="thecaseroom vexengames devlog">
                 <div class="blog-thumb-wrapper">
                     <img src="images/thecaseroom/main-menu.webp" alt="The Case Room Ana Menü" class="blog-thumb" loading="lazy" width="1920" height="1080">
@@ -153,42 +120,40 @@
                     <div class="card-tags">
                         <span class="card-tag">The Case Room</span>
                         <span class="card-tag">Vexen Games</span>
-                        <span class="card-tag">Devlog</span>
                     </div>
                     <h2 class="blog-card-title">İkinci Oyunumuz Üzerinde Çalışıyoruz: The Case Room</h2>
                     <p class="blog-card-excerpt">
-                        Fishing Store Simulator'da son düzlüğe girip ekip de 3 kişiye çıkınca boş durmadık, ikinci oyunumuzun temellerini de attık: The Case Room.
+                        Fishing Store Simulator'da son düzlüğe girip ekip 3 kişiye çıkınca ikinci oyunumuzun temellerini de attık.
                     </p>
                     <div class="blog-card-footer">
-                        <span class="card-date"><i class="far fa-calendar-alt"></i> 16 Aralık 2026</span>
-                        <span class="card-read-more">Yazıyı Oku &rarr;</span>
+                        <span>16 Ara 2026</span>
+                        <span class="card-read-more">Yazıyı Oku →</span>
                     </div>
                 </div>
             </a>
 
-            <!-- Post 6: Vexen Games ve 3 Kişilik Ekibimiz -->
+            <!-- Post 6: Vexen Games -->
             <a href="vexen-games-ve-yeni-ekibimiz.html" class="blog-card" data-tags="vexengames devlog">
                 <div class="blog-thumb-wrapper">
-                    <img src="images/vexengames/vexen-og.jpg" alt="Vexen Games Logosu" class="blog-thumb" loading="lazy" width="1200" height="630">
+                    <img src="images/vexengames/vexen-og.jpg" alt="Vexen Games" class="blog-thumb" loading="lazy" width="1200" height="630">
                 </div>
                 <div class="blog-card-body">
                     <div class="card-tags">
                         <span class="card-tag">Vexen Games</span>
                         <span class="card-tag">Stüdyo</span>
-                        <span class="card-tag">Devlog</span>
                     </div>
                     <h2 class="blog-card-title">Ekibimiz 3 Kişiye Çıktı ve Vexen Games Yayında!</h2>
                     <p class="blog-card-excerpt">
-                        Yaz tatilinde tek başıma prototipini kurcalamaya başladığım iş bayağı büyüdü. Artık 3 kişilik bir ekip olarak Vexen Games çatısı altında devam ediyoruz ve vexengames.com yayında.
+                        Yaz tatilinde tek başıma başladığım iş 3 kişilik bir stüdyoya dönüştü, vexengames.com yayında.
                     </p>
                     <div class="blog-card-footer">
-                        <span class="card-date"><i class="far fa-calendar-alt"></i> 16 Aralık 2026</span>
-                        <span class="card-read-more">Yazıyı Oku &rarr;</span>
+                        <span>16 Ara 2026</span>
+                        <span class="card-read-more">Yazıyı Oku →</span>
                     </div>
                 </div>
             </a>
 
-            <!-- Post 5: Fishing Store Simulator Ultimate Games Anlaşması -->
+            <!-- Post 5: Ultimate Games -->
             <a href="fishing-store-simulator-ultimate-games-anlasmasi.html" class="blog-card" data-tags="fishingstoresim vexengames devlog steam">
                 <div class="blog-thumb-wrapper">
                     <img src="images/ultimategames/fss-bg.webp" alt="Fishing Store Simulator ve Ultimate Games" class="blog-thumb" loading="lazy" width="1438" height="810">
@@ -201,38 +166,37 @@
                     </div>
                     <h2 class="blog-card-title">Fishing Store Simulator İçin Ultimate Games ile Anlaştık!</h2>
                     <p class="blog-card-excerpt">
-                        Önceki yayıncı görüşmelerinden eli boş dönünce biraz yorulmuştuk ama bu sefer işler istediğimiz gibi gitti. Fishing Store Simulator için Ultimate Games ile el sıkıştık.
+                        Önceki yayıncı görüşmelerinden sonra bu sefer işler istediğimiz gibi gitti, Ultimate Games ile el sıkıştık.
                     </p>
                     <div class="blog-card-footer">
-                        <span class="card-date"><i class="far fa-calendar-alt"></i> 16 Aralık 2026</span>
-                        <span class="card-read-more">Yazıyı Oku &rarr;</span>
+                        <span>16 Ara 2026</span>
+                        <span class="card-read-more">Yazıyı Oku →</span>
                     </div>
                 </div>
             </a>
 
-            <!-- Post 4: Oyunumuz İlk Haftasında Ne Kadar Wishlist Topladı? -->
+            <!-- Post 4: First Week Wishlists -->
             <a href="oyunumuz-ilk-haftasinda-ne-kadar-wishlist-topladi.html" class="blog-card" data-tags="fishingstoresim devlog steam">
                 <div class="blog-thumb-wrapper">
-                    <img src="images/fishingstoresim/StoreFirstWeekAnalyz/wishlist.png" alt="Oyunumuz İlk Haftasında Ne Kadar Wishlist Topladı?" class="blog-thumb" loading="lazy" width="1037" height="891">
+                    <img src="images/fishingstoresim/StoreFirstWeekAnalyz/wishlist.png" alt="İlk Hafta Wishlist Grafiği" class="blog-thumb" loading="lazy" width="1037" height="891">
                 </div>
                 <div class="blog-card-body">
                     <div class="card-tags">
                         <span class="card-tag">Fishing Store Simulator</span>
                         <span class="card-tag">Steam</span>
-                        <span class="card-tag">Devlog</span>
                     </div>
                     <h2 class="blog-card-title">Oyunumuz İlk Haftasında Ne Kadar Wishlist Topladı?</h2>
                     <p class="blog-card-excerpt">
-                        1 hafta önce nihayet oyunumuzun mağaza sayfasını yayınladık. Onca emekten sonra ilk 1 haftadaki istatistikler belli oldu, biz pek memnun değiliz...
+                        Mağaza sayfasını açtıktan sonraki ilk 1 haftanın istatistikleri: 37 wishlist, 759 ziyaret ve gelecek planları.
                     </p>
                     <div class="blog-card-footer">
-                        <span class="card-date"><i class="far fa-calendar-alt"></i> 7 Kasım 2026</span>
-                        <span class="card-read-more">Yazıyı Oku &rarr;</span>
+                        <span>7 Kas 2026</span>
+                        <span class="card-read-more">Yazıyı Oku →</span>
                     </div>
                 </div>
             </a>
 
-            <!-- Post 3: Fishing Store Simulator Steam Mağazası Yayında -->
+            <!-- Post 3: Steam Store Live -->
             <a href="fishing-store-simulator-steam-magazasi-yayinda.html" class="blog-card" data-tags="fishingstoresim devlog steam">
                 <div class="blog-thumb-wrapper">
                     <img src="images/fishingstoresim/Store/SteamStoreSS.webp" alt="Fishing Store Simulator Steam Mağazası" class="blog-thumb" loading="lazy" width="1867" height="640">
@@ -241,20 +205,19 @@
                     <div class="card-tags">
                         <span class="card-tag">Fishing Store Simulator</span>
                         <span class="card-tag">Steam</span>
-                        <span class="card-tag">Devlog</span>
                     </div>
                     <h2 class="blog-card-title">Fishing Store Simulator Steam Mağazası Yayında!</h2>
                     <p class="blog-card-excerpt">
-                        Sınav haftama girerken oyunumun Steam mağaza sayfasını açmanın heyecanını yaşıyorum. Bunca emeğin istatistiğe döndüğünü görmek ve sınav haftasından sonra bol bol içerik üretmek istiyorum...
+                        Sınav haftama girerken oyunumun Steam mağaza sayfasını açmanın heyecanı ve sonraki hedefler.
                     </p>
                     <div class="blog-card-footer">
-                        <span class="card-date"><i class="far fa-calendar-alt"></i> 31 Ekim 2026</span>
-                        <span class="card-read-more">Yazıyı Oku &rarr;</span>
+                        <span>31 Eki 2026</span>
+                        <span class="card-read-more">Yazıyı Oku →</span>
                     </div>
                 </div>
             </a>
 
-            <!-- Post 2: Fishing Store Simulator Işıklandırma Devlog -->
+            <!-- Post 2: Lighting -->
             <a href="isiklandirma-ao-god-rays-local-volume.html" class="blog-card" data-tags="fishingstoresim devlog isiklandirma unity">
                 <div class="blog-thumb-wrapper">
                     <img src="images/fishingstoresim/Lightning/5.webp" alt="Local Volume ve AO ile Işıklandırma" class="blog-thumb" loading="lazy" width="1920" height="1080">
@@ -262,56 +225,52 @@
                 <div class="blog-card-body">
                     <div class="card-tags">
                         <span class="card-tag">Fishing Store Simulator</span>
-                        <span class="card-tag">Devlog</span>
                         <span class="card-tag">Işıklandırma</span>
                     </div>
                     <h2 class="blog-card-title">AO, God Rays ve Local Volume ile Çok Daha Kaliteli ve Sıcak Bir Işıklandırma Hazırlamak</h2>
                     <p class="blog-card-excerpt">
-                        İç mekan ışıklandırmasındaki soğuk ve cansız duruşu kırmak için Mixed Lighting denemelerinden sonra Local Volume, AO ve God Rays ile aradığımız sıcak atmosfere nasıl ulaştık?
+                        Soğuk iç mekan ışığını Local Volume, AO, God Rays ve Reflection Probe ile nasıl sıcak bir atmosfere çevirdik?
                     </p>
                     <div class="blog-card-footer">
-                        <span class="card-date"><i class="far fa-calendar-alt"></i> 10 Ekim 2026</span>
-                        <span class="card-read-more">Yazıyı Oku &rarr;</span>
+                        <span>10 Eki 2026</span>
+                        <span class="card-read-more">Yazıyı Oku →</span>
                     </div>
                 </div>
             </a>
 
-            <!-- Post 1: Fishing Store Simulator Steam Kapsülleri -->
+            <!-- Post 1: Steam Capsules -->
             <a href="steam-kapsul-tasarim-sureci.html" class="blog-card" data-tags="fishingstoresim devlog steam tasarim">
                 <div class="blog-thumb-wrapper">
-                    <img src="images/fishingstoresim/store_header.png" alt="Fishing Store Simulator Steam Header" class="blog-thumb">
+                    <img src="images/fishingstoresim/store_header.png" alt="Fishing Store Simulator Steam Header" class="blog-thumb" loading="lazy">
                 </div>
                 <div class="blog-card-body">
                     <div class="card-tags">
                         <span class="card-tag">Fishing Store Simulator</span>
-                        <span class="card-tag">Devlog</span>
                         <span class="card-tag">Tasarım</span>
                     </div>
                     <h2 class="blog-card-title">Steam Kapsül Tasarım Süreci ve 'AI Slop' Mücadelesi</h2>
                     <p class="blog-card-excerpt">
-                        Oyunumuzun %95 gibi çok büyük bir kısmının bitmiş olmasıyla beraber sürekli ertelediğim Steam kapsülleri beni strese sokuyordu. "AI Slop" görüntüsünden kaçınarak içimize sinen bir seviyeye nasıl ulaştık?
+                        Grafik tasarımcı olmadan "AI Slop" görüntüsünden kaçınıp Photoshop ile içimize sinen kapsülleri çıkarma süreci.
                     </p>
                     <div class="blog-card-footer">
-                        <span class="card-date"><i class="far fa-calendar-alt"></i> 7 Ekim 2026</span>
-                        <span class="card-read-more">Yazıyı Oku &rarr;</span>
+                        <span>7 Eki 2026</span>
+                        <span class="card-read-more">Yazıyı Oku →</span>
                     </div>
                 </div>
             </a>
 
         </div>
 
-        <!-- Empty state when no cards match filter -->
         <div class="empty-state" id="emptyState">
             <i class="far fa-folder-open"></i>
             <h3>Bu etikette henüz yazı bulunmuyor</h3>
-            <p>Çok yakında yeni projeler ve devlog yazılarıyla burası dolacak!</p>
+            <p>Çok yakında yeni projeler ve devlog yazılarıyla burası dolacak.</p>
         </div>
-
     </main>
 
     <footer class="site-footer">
-        <div class="wrap footer-content">
-            <p class="meta">© 2026 Enes Çetin</p>
+        <div class="wrap footer-inner">
+            <p class="footer-copy">© 2026 Enes Çetin</p>
             <div class="footer-links">
                 <a href="https://vexengames.com" target="_blank" rel="noopener noreferrer">Vexen Games</a>
                 <a href="https://github.com/en3xys" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -323,7 +282,7 @@
         </div>
     </footer>
 
-    <!-- Filter JS Script -->
+    <script src="../js/cinematic.js"></script>
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             const filterBtns = document.querySelectorAll('.filter-btn');
@@ -332,24 +291,17 @@
 
             function applyFilter(filter) {
                 let visibleCount = 0;
-
                 filterBtns.forEach(btn => {
                     const selected = btn.dataset.filter === filter;
                     btn.classList.toggle('active', selected);
                     btn.setAttribute('aria-pressed', String(selected));
                 });
-
                 blogCards.forEach(card => {
                     const tags = card.dataset.tags.split(/\s+/);
                     card.hidden = filter !== 'all' && !tags.includes(filter);
                     if (!card.hidden) visibleCount++;
                 });
-
-                if (visibleCount === 0) {
-                    emptyState.style.display = 'block';
-                } else {
-                    emptyState.style.display = 'none';
-                }
+                emptyState.style.display = visibleCount === 0 ? 'block' : 'none';
             }
 
             filterBtns.forEach(btn => {
@@ -364,10 +316,7 @@
                 const hash = window.location.hash.replace('#', '').trim().toLowerCase();
                 if (hash) {
                     const matchingBtn = Array.from(filterBtns).find(btn => btn.dataset.filter === hash);
-                    if (matchingBtn) {
-                        applyFilter(hash);
-                        return;
-                    }
+                    if (matchingBtn) { applyFilter(hash); return; }
                 }
                 applyFilter('all');
             }
@@ -376,6 +325,5 @@
             checkHash();
         });
     </script>
-
 </body>
 </html>

@@ -50,76 +50,14 @@
     <link rel="icon" type="image/png" href="../img/logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="../css/site.css">
-    <link rel="stylesheet" href="../css/theme.css">
-    <script src="../js/theme.js"></script>
-
-    <style>
-        main {
-            max-width: 860px;
-            margin: 40px auto 70px auto;
-            padding: 0 20px;
-        }
-        .tcr-gallery-box {
-            margin: 28px 0;
-            padding: 20px;
-            background: var(--gray);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-        }
-        .tcr-gallery-box h3 {
-            margin: 0 0 4px 0;
-            font-size: 1.08rem;
-            color: var(--dark);
-        }
-        .tcr-gallery-box p.sub {
-            margin: 0 0 16px 0;
-            font-size: 0.85rem;
-            color: var(--text-muted);
-        }
-        .tcr-grid {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 14px;
-        }
-        @media (max-width: 620px) {
-            .tcr-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-        .tcr-card {
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            border-radius: 10px;
-            overflow: hidden;
-            cursor: pointer;
-            transition: transform 0.2s ease, border-color 0.2s ease;
-        }
-        .tcr-card:hover {
-            transform: translateY(-2px);
-            border-color: var(--border-hover);
-        }
-        .tcr-card img {
-            width: 100%;
-            aspect-ratio: 16 / 9;
-            object-fit: cover;
-            display: block;
-        }
-        .tcr-card-caption {
-            padding: 8px 12px;
-            font-size: 0.8rem;
-            font-weight: 600;
-            color: var(--dark);
-            border-top: 1px solid var(--border);
-        }
-    </style>
+    <link rel="stylesheet" href="../css/cinematic.css">
 </head>
 <body>
-
     <a class="skip-link" href="#main">İçeriğe geç</a>
-    <header class="site-header">
+
+    <header class="site-header" id="siteHeader">
         <div class="wrap topbar">
             <a class="wordmark" href="../index.html" aria-label="Enes Çetin, ana sayfa">
                 <svg class="wordmark-mark" viewBox="92 89 328 328" aria-hidden="true">
@@ -134,43 +72,35 @@
                 Enes Çetin
             </a>
             <nav class="site-nav" aria-label="Ana menü">
-                <a href="../index.html#projects">Projeler</a>
-                <a href="../blog/index.html">Blog</a>
+                <a href="../index.html#games">Oyunlar</a>
+                <a href="index.html" aria-current="page">Blog</a>
                 <a href="../about.html">Hakkımda</a>
                 <a href="../contact.html">İletişim</a>
             </nav>
-            <button class="theme-switch" id="themeToggle" type="button" aria-label="Temayı değiştir"></button>
         </div>
     </header>
 
-    <main id="main" tabindex="-1">
-        <a href="index.html" class="back-link">
-            <i class="fas fa-arrow-left"></i> Tüm Blog Yazılarına Dön
-        </a>
-
-        <article class="article-card">
-            <div class="post-header">
-                <div class="post-tags">
-                    <span class="tag-pill"><i class="fas fa-folder-open"></i> The Case Room</span>
-                    <span class="tag-pill"><i class="fas fa-users"></i> Vexen Games</span>
-                    <span class="tag-pill"><i class="fas fa-code"></i> Devlog</span>
-                </div>
-
-                <h1 class="post-title">İkinci Oyunumuz Üzerinde Çalışıyoruz: The Case Room</h1>
-
-                <div class="post-meta">
-                    <span class="meta-item"><i class="fas fa-user-edit"></i> Enes Çetin</span>
-                    <span class="meta-item"><i class="fas fa-calendar-alt"></i> 16 Aralık 2026</span>
-                    <span class="meta-item"><i class="fas fa-clock"></i> 1 dk okuma</span>
-                </div>
+    <section class="page-hero" aria-labelledby="post-title">
+        <img src="images/thecaseroom/main-menu.webp" alt="" class="page-hero-bg" width="1920" height="1080" fetchpriority="high" aria-hidden="true">
+        <div class="page-hero-scrim" aria-hidden="true"></div>
+        <div class="wrap-article">
+            <a href="index.html" class="back-link"><i class="fas fa-arrow-left"></i> Tüm Yazılara Dön</a>
+            <div class="post-tags">
+                <span class="tag-pill"><i class="fas fa-folder-open"></i> The Case Room</span>
+                <span class="tag-pill"><i class="fas fa-users"></i> Vexen Games</span>
+                <span class="tag-pill"><i class="fas fa-code"></i> Devlog</span>
             </div>
-
-            <!-- Featured Image -->
-            <div class="featured-image-wrapper img-lightbox-trigger" data-caption="The Case Room — Ana menü ve masa başı atmosferi">
-                <img src="images/thecaseroom/main-menu.webp" alt="The Case Room Ana Menü" class="featured-image" width="1920" height="1080" fetchpriority="high">
-                <div class="image-caption"><i class="fas fa-search-plus"></i> The Case Room ana menü görünümü — Büyütmek için tıklayın</div>
+            <h1 id="post-title">İkinci Oyunumuz Üzerinde Çalışıyoruz: The Case Room</h1>
+            <div class="post-meta">
+                <span class="meta-item"><i class="fas fa-user-edit"></i> Enes Çetin</span>
+                <span class="meta-item"><i class="fas fa-calendar-alt"></i> 16 Aralık 2026</span>
+                <span class="meta-item"><i class="fas fa-clock"></i> 1 dk okuma</span>
             </div>
+        </div>
+    </section>
 
+    <main id="main" tabindex="-1" class="wrap-article article-main">
+        <article>
             <div class="article-content">
                 <p>
                     Fishing Store Simulator'da son düzlüğe girip ekip de 3 kişiye çıkınca boş durmadık, ikinci oyunumuzun temellerini de attık: <strong>The Case Room</strong>.
@@ -184,7 +114,6 @@
                     İlk oyunda yaşadığımız aksaklıklar, co-op tarafında çıkardığımız dersler ve ekip içi düzen bu projeye çok hızlı yansıdı. Daha erken aşamada olmamıza rağmen atmosferi şimdiden içimize sinmeye başladı.
                 </p>
 
-                <!-- Preview Gallery -->
                 <div class="tcr-gallery-box">
                     <h3><i class="fas fa-images"></i> Geliştirmeden İlk Kareler</h3>
                     <p class="sub">Oyunun mevcut halinden birkaç ekran görüntüsü (Büyütmek için tıklayabilirsiniz):</p>
@@ -217,15 +146,13 @@
                 </p>
             </div>
 
-            <!-- Blog Post Navigation -->
             <div class="post-nav-container">
                 <a href="vexen-games-ve-yeni-ekibimiz.html" class="post-nav-card">
-                    <span class="post-nav-label"><i class="fas fa-arrow-left"></i> Önceki Devlog Yazısı</span>
+                    <span class="post-nav-label"><i class="fas fa-arrow-left"></i> Önceki Devlog</span>
                     <span class="post-nav-title">Ekibimiz 3 Kişiye Çıktı ve Vexen Games Yayında!</span>
                 </a>
             </div>
 
-            <!-- Game & Discord CTA -->
             <div class="project-link-card">
                 <div class="plc-info">
                     <h4>The Case Room &amp; Vexen Games</h4>
@@ -233,20 +160,19 @@
                 </div>
                 <div class="plc-actions">
                     <a href="https://vexengames.com/tr/games/the-case-room" target="_blank" rel="noopener noreferrer" class="plc-btn">
-                        <i class="fas fa-external-link-alt"></i> Oyun Sayfası
+                        Oyun Sayfası ↗
                     </a>
                     <a href="https://discord.gg/Mweg4MKBbJ" target="_blank" rel="noopener noreferrer" class="plc-btn-steam">
                         <i class="fab fa-discord"></i> Discord'a Katıl
                     </a>
                 </div>
             </div>
-
         </article>
     </main>
 
     <footer class="site-footer">
-        <div class="wrap footer-content">
-            <p class="meta">© 2026 Enes Çetin</p>
+        <div class="wrap footer-inner">
+            <p class="footer-copy">© 2026 Enes Çetin</p>
             <div class="footer-links">
                 <a href="https://vexengames.com" target="_blank" rel="noopener noreferrer">Vexen Games</a>
                 <a href="https://github.com/en3xys" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -258,44 +184,12 @@
         </div>
     </footer>
 
-    <!-- Lightbox Modal -->
     <div id="lightboxModal" class="lightbox-modal">
         <span class="lightbox-close" title="Kapat">&times;</span>
         <img class="lightbox-img" id="lightboxImg" alt="Büyütülmüş Görsel">
         <div id="lightboxCaption" class="lightbox-caption"></div>
     </div>
 
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const modal = document.getElementById('lightboxModal');
-            const modalImg = document.getElementById('lightboxImg');
-            const captionText = document.getElementById('lightboxCaption');
-            const closeBtn = document.querySelector('.lightbox-close');
-
-            function openLightbox(src, caption) {
-                modal.style.display = 'flex';
-                modalImg.src = src;
-                captionText.textContent = caption || '';
-            }
-
-            document.querySelectorAll('.img-lightbox-trigger').forEach(trigger => {
-                trigger.addEventListener('click', () => {
-                    const img = trigger.querySelector('img');
-                    if (img) {
-                        openLightbox(img.src, trigger.getAttribute('data-caption'));
-                    }
-                });
-            });
-
-            closeBtn.addEventListener('click', () => { modal.style.display = 'none'; });
-            modal.addEventListener('click', (e) => {
-                if (e.target === modal) modal.style.display = 'none';
-            });
-            document.addEventListener('keydown', (e) => {
-                if (e.key === 'Escape') modal.style.display = 'none';
-            });
-        });
-    </script>
-
+    <script src="../js/cinematic.js"></script>
 </body>
 </html>

@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>İletişim | Enes Çetin</title>
-    <meta name="description" content="Enes Çetin iletişim kanalları: E-posta, GitHub, LinkedIn, Google Play ve Instagram bağlantıları.">
+    <meta name="description" content="Enes Çetin iletişim kanalları: E-posta, Vexen Games, GitHub, LinkedIn, Google Play ve Instagram bağlantıları.">
     <meta name="author" content="Enes Çetin">
     <meta name="google-site-verification" content="TQxXKDguKToObDTY3gqACdXx5j2RQaTUSalGz2P1AHY">
     <link rel="canonical" href="https://enescetin.net/contact.html">
@@ -13,16 +13,16 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://enescetin.net/contact.html">
     <meta property="og:title" content="İletişim | Enes Çetin">
-    <meta property="og:description" content="Enes Çetin iletişim kanalları: E-posta, GitHub, LinkedIn, Google Play ve Instagram bağlantıları.">
-    <meta property="og:image" content="https://enescetin.net/img/LogomYatay.jpg">
+    <meta property="og:description" content="Enes Çetin iletişim kanalları: E-posta, Vexen Games, GitHub, LinkedIn, Google Play ve Instagram.">
+    <meta property="og:image" content="https://enescetin.net/img/enes-cetin.webp">
     <meta property="og:locale" content="tr_TR">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://enescetin.net/contact.html">
     <meta name="twitter:title" content="İletişim | Enes Çetin">
-    <meta name="twitter:description" content="Enes Çetin iletişim kanalları: E-posta, GitHub, LinkedIn, Google Play ve Instagram bağlantıları.">
-    <meta name="twitter:image" content="https://enescetin.net/img/LogomYatay.jpg">
+    <meta name="twitter:description" content="Enes Çetin iletişim kanalları: E-posta, Vexen Games, GitHub, LinkedIn, Google Play ve Instagram.">
+    <meta name="twitter:image" content="https://enescetin.net/img/enes-cetin.webp">
 
     <!-- Schema.org Structured Data (JSON-LD) -->
     <script type="application/ld+json">
@@ -43,27 +43,14 @@
     <link rel="icon" type="image/png" href="img/logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="css/site.css">
-    <link rel="stylesheet" href="css/theme.css">
-    <script src="js/theme.js"></script>
-    <style>
-        main {
-            max-width: 860px;
-            margin: 45px auto 60px auto;
-            padding: 0 20px;
-        }
-        .info-strip-item {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-        }
-    </style>
+    <link rel="stylesheet" href="css/cinematic.css">
 </head>
 <body>
     <a class="skip-link" href="#main">İçeriğe geç</a>
-    <header class="site-header">
+
+    <header class="site-header" id="siteHeader">
         <div class="wrap topbar">
             <a class="wordmark" href="index.html" aria-label="Enes Çetin, ana sayfa">
                 <svg class="wordmark-mark" viewBox="92 89 328 328" aria-hidden="true">
@@ -78,102 +65,117 @@
                 Enes Çetin
             </a>
             <nav class="site-nav" aria-label="Ana menü">
-                <a href="index.html#projects">Projeler</a>
+                <a href="index.html#games">Oyunlar</a>
                 <a href="blog/index.html">Blog</a>
                 <a href="about.html">Hakkımda</a>
                 <a href="contact.html" aria-current="page">İletişim</a>
             </nav>
-            <button class="theme-switch" id="themeToggle" type="button" aria-label="Temayı değiştir"></button>
         </div>
     </header>
 
-    <main id="main" tabindex="-1">
-        <div class="contact-header">
-            <p class="meta page-kicker">Bağlantılar</p>
-            <h1>İletişim</h1>
-            <p>Projelerim, iş birliği teklifleri, oyun fikirleri veya aklınıza takılan her şey için bana dilediğiniz kanaldan yazabilirsiniz.</p>
+    <section class="page-hero compact" aria-labelledby="contact-title">
+        <img src="blog/images/thecaseroom/main-menu.webp" alt="" class="page-hero-bg" width="1920" height="1080" fetchpriority="high" aria-hidden="true">
+        <div class="page-hero-scrim" aria-hidden="true"></div>
+        <div class="wrap-article">
+            <p class="page-kicker">Bağlantılar · Bursa, TR</p>
+            <h1 id="contact-title">İletişim</h1>
+            <p class="page-hero-lead">Projeler, iş birliği veya merhaba demek için dilediğin kanaldan yazabilirsin.</p>
         </div>
+    </section>
 
-        <!-- Featured Email Box -->
-        <div class="email-feature-card">
-            <div class="email-left">
-                <div class="email-icon-box">
-                    <i class="fas fa-envelope-open-text"></i>
-                </div>
-                <div class="email-text">
-                    <h3>Doğrudan E-posta Gönderin</h3>
+    <main id="main" tabindex="-1" class="wrap-article article-main">
+        <div class="email-card">
+            <div class="email-card-left">
+                <div class="email-card-icon"><i class="fas fa-envelope"></i></div>
+                <div>
+                    <h2>Doğrudan E-posta</h2>
                     <p>mail.enescetin@gmail.com</p>
                 </div>
             </div>
-            <a href="mailto:mail.enescetin@gmail.com" class="email-btn">
-                <i class="fas fa-paper-plane"></i> Mail Gönder
+            <a href="mailto:mail.enescetin@gmail.com" class="btn-pill-light">
+                Mail Gönder ↗
             </a>
         </div>
 
-        <!-- Platform Channels Grid -->
         <div class="channels-grid">
+            <a href="https://vexengames.com" target="_blank" rel="noopener noreferrer" class="channel-card">
+                <div class="channel-left">
+                    <div class="channel-icon" style="padding: 0.35rem;"><img src="blog/images/vexengames/vexen-mark-light.webp" alt="Vexen Games" width="261" height="530" style="height: 100%; width: auto;"></div>
+                    <div>
+                        <h3>Vexen Games</h3>
+                        <span>Stüdyo sitesi &amp; basın kiti</span>
+                    </div>
+                </div>
+                <span class="channel-arrow">↗</span>
+            </a>
+
+            <a href="https://discord.gg/Mweg4MKBbJ" target="_blank" rel="noopener noreferrer" class="channel-card">
+                <div class="channel-left">
+                    <div class="channel-icon"><i class="fab fa-discord"></i></div>
+                    <div>
+                        <h3>Discord</h3>
+                        <span>Oyun topluluğu &amp; playtest</span>
+                    </div>
+                </div>
+                <span class="channel-arrow">↗</span>
+            </a>
+
             <a href="https://github.com/en3xys" target="_blank" rel="noopener noreferrer" class="channel-card">
-                <div class="channel-icon icon-github">
-                    <i class="fab fa-github"></i>
+                <div class="channel-left">
+                    <div class="channel-icon"><i class="fab fa-github"></i></div>
+                    <div>
+                        <h3>GitHub</h3>
+                        <span>Depolar &amp; kodlar</span>
+                    </div>
                 </div>
-                <div class="channel-info">
-                    <h3>GitHub</h3>
-                    <span>Açık kaynak depolar & kodlar</span>
-                </div>
-                <div class="channel-arrow"><i class="fas fa-arrow-right"></i></div>
+                <span class="channel-arrow">↗</span>
             </a>
 
             <a href="https://www.linkedin.com/in/enes-%C3%A7etin-363b74324/" target="_blank" rel="noopener noreferrer" class="channel-card">
-                <div class="channel-icon icon-linkedin">
-                    <i class="fab fa-linkedin-in"></i>
+                <div class="channel-left">
+                    <div class="channel-icon"><i class="fab fa-linkedin-in"></i></div>
+                    <div>
+                        <h3>LinkedIn</h3>
+                        <span>Profesyonel profil</span>
+                    </div>
                 </div>
-                <div class="channel-info">
-                    <h3>LinkedIn</h3>
-                    <span>Profesyonel kariyer & ağ</span>
-                </div>
-                <div class="channel-arrow"><i class="fas fa-arrow-right"></i></div>
+                <span class="channel-arrow">↗</span>
             </a>
 
             <a href="https://play.google.com/store/apps/dev?id=6855907188560115347" target="_blank" rel="noopener noreferrer" class="channel-card">
-                <div class="channel-icon icon-play">
-                    <i class="fab fa-google-play"></i>
+                <div class="channel-left">
+                    <div class="channel-icon"><i class="fab fa-google-play"></i></div>
+                    <div>
+                        <h3>Google Play</h3>
+                        <span>Yayınlanan mobil uygulamalar</span>
+                    </div>
                 </div>
-                <div class="channel-info">
-                    <h3>Google Play</h3>
-                    <span>Yayınlanan mobil uygulamalar</span>
-                </div>
-                <div class="channel-arrow"><i class="fas fa-arrow-right"></i></div>
+                <span class="channel-arrow">↗</span>
             </a>
 
             <a href="https://www.instagram.com/en3xys/?hl=tr" target="_blank" rel="noopener noreferrer" class="channel-card">
-                <div class="channel-icon icon-instagram">
-                    <i class="fab fa-instagram"></i>
+                <div class="channel-left">
+                    <div class="channel-icon"><i class="fab fa-instagram"></i></div>
+                    <div>
+                        <h3>Instagram</h3>
+                        <span>@en3xys</span>
+                    </div>
                 </div>
-                <div class="channel-info">
-                    <h3>Instagram</h3>
-                    <span>Kişisel profil & paylaşımlar</span>
-                </div>
-                <div class="channel-arrow"><i class="fas fa-arrow-right"></i></div>
+                <span class="channel-arrow">↗</span>
             </a>
         </div>
 
-        <!-- Quick Availability Info Strip -->
-        <div class="info-strip">
-            <div class="info-strip-item">
-                <i class="fas fa-bolt" style="color: var(--primary);"></i>
-                <span>Genellikle 24 saat içinde yanıt veriyorum</span>
-            </div>
-            <div class="info-strip-item">
-                <i class="fas fa-map-marker-alt" style="color: var(--primary);"></i>
-                <span>Bursa, Türkiye (GMT+3)</span>
-            </div>
+        <div class="contact-meta-strip">
+            <span><i class="fas fa-bolt"></i> Genellikle 24 saat içinde dönüş yapıyorum</span>
+            <span><i class="fas fa-map-marker-alt"></i> Bursa, Türkiye (GMT+3)</span>
         </div>
     </main>
 
     <footer class="site-footer">
-        <div class="wrap footer-content">
-            <p class="meta">© 2026 Enes Çetin</p>
+        <div class="wrap footer-inner">
+            <p class="footer-copy">© 2026 Enes Çetin</p>
             <div class="footer-links">
+                <a href="https://vexengames.com" target="_blank" rel="noopener noreferrer">Vexen Games</a>
                 <a href="https://github.com/en3xys" target="_blank" rel="noopener noreferrer">GitHub</a>
                 <a href="https://www.linkedin.com/in/enes-%C3%A7etin-363b74324/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                 <a href="https://play.google.com/store/apps/dev?id=6855907188560115347" target="_blank" rel="noopener noreferrer">Google Play</a>
@@ -182,5 +184,7 @@
             </div>
         </div>
     </footer>
+
+    <script src="js/cinematic.js"></script>
 </body>
 </html>
