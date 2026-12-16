@@ -116,6 +116,10 @@ a:focus-visible, button:focus-visible {
 .theme-switch::before { content: "☾"; font: 1.35rem/1 "Segoe UI Symbol", sans-serif; }
 [data-theme="dark"] .theme-switch::before { content: "☀"; }
 
+.logo-on-dark { display: none; }
+:root[data-theme="dark"] .logo-on-light { display: none; }
+:root[data-theme="dark"] .logo-on-dark { display: block; }
+
 .site-footer { border-top: 1px solid var(--rule); }
 .footer-content {
     display: flex;

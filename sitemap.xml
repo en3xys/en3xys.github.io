@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://enescetin.net/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.00</priority>
   </url>
   <url>
     <loc>https://enescetin.net/about.html</loc>
-    <lastmod>2026-08-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://enescetin.net/projects/fishingstoresim.html</loc>
-    <lastmod>2026-08-30</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.00</priority>
   </url>
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://enescetin.net/blog/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -75,6 +75,24 @@
   <url>
     <loc>https://enescetin.net/blog/oyunumuz-ilk-haftasinda-ne-kadar-wishlist-topladi.html</loc>
     <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://enescetin.net/blog/fishing-store-simulator-ultimate-games-anlasmasi.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://enescetin.net/blog/vexen-games-ve-yeni-ekibimiz.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://enescetin.net/blog/ikinci-oyunumuz-the-case-room.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
